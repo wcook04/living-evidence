@@ -1,0 +1,271 @@
+{
+ "id": "speech-bci",
+ "kind": "research",
+ "status": "answer",
+ "question": "Could someone with ALS use the implant to communicate at home without a researcher present?",
+ "subject": "Using a speech brain-computer interface at home with ALS",
+ "short_name": "A brain implant that turns attempted speech into text",
+ "stage": 1,
+ "tone": "early",
+ "one_line": "One person with ALS used it at home with no researcher present.",
+ "dated": "2026-12-13",
+ "passages": [
+  {
+   "id": "one-person",
+   "part": "answer",
+   "text": "Yes, for one participant.",
+   "basis": "interpretation",
+   "check": "How many people does this home-use result describe?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  },
+  {
+   "id": "assistance",
+   "part": "answer",
+   "text": " At first a researcher helped with each home session.",
+   "basis": "report",
+   "check": "What did the researcher have to do at each session?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+     "where": "Methods and Figure 4A. Participant code in the accompanying Dryad record, doi:10.5061/dryad.dncjsxm85",
+     "pmid": "39141853",
+     "disputes": [],
+     "kind": "Researcher-assisted home sessions",
+     "date": "2024-08-14",
+     "finding": "The participant communicated in conversation mode for 248.3 hours across 72 home sessions. The system turned attempts to speak into text.",
+     "limit": "A researcher had to connect and launch the system. Use at home still required research staff."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "part": "answer",
+   "text": " From day 281 after implantation, care partners could set up the equipment so the participant could communicate at home without research staff.",
+   "basis": "report",
+   "check": "Who could set up the system from day 281 in Figure 1d?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  },
+  {
+   "id": "cursor",
+   "part": "answer",
+   "text": " The team added cursor control on day 358.",
+   "basis": "report",
+   "check": "When does Figure 3b show the team adding cursor control?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  },
+  {
+   "id": "identity",
+   "part": "limits",
+   "text": "All three reports concern the same BrainGate2 participant, T15. They show how use changed for one person.",
+   "basis": "comparison",
+   "check": "Do these reports describe different people or different tasks for T15?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+     "where": "Methods and Figure 4A. Participant code in the accompanying Dryad record, doi:10.5061/dryad.dncjsxm85",
+     "pmid": "39141853",
+     "disputes": [],
+     "kind": "Researcher-assisted home sessions",
+     "date": "2024-08-14",
+     "finding": "The participant communicated in conversation mode for 248.3 hours across 72 home sessions. The system turned attempts to speak into text.",
+     "limit": "A researcher had to connect and launch the system. Use at home still required research staff."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41586-025-09127-3",
+     "where": "Figures 1 and 3 and supplementary videos identifying T15",
+     "pmid": "40506548",
+     "disputes": [],
+     "kind": "Voice synthesis study",
+     "date": "2025-06-12",
+     "finding": "The same participant could vary the intonation of a computer-generated voice in real time, including making a sentence sound like a question.",
+     "limit": "This demonstration tested control of synthetic speech. It did not establish that the participant could use that system alone at home."
+    },
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  },
+  {
+   "id": "generalisability",
+   "part": "limits",
+   "text": " They cannot tell us how often other people with ALS would achieve the same independence.",
+   "basis": "interpretation",
+   "check": "What could another participant reasonably expect these observations to establish?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+     "where": "Methods and Figure 4A. Participant code in the accompanying Dryad record, doi:10.5061/dryad.dncjsxm85",
+     "pmid": "39141853",
+     "disputes": [],
+     "kind": "Researcher-assisted home sessions",
+     "date": "2024-08-14",
+     "finding": "The participant communicated in conversation mode for 248.3 hours across 72 home sessions. The system turned attempts to speak into text.",
+     "limit": "A researcher had to connect and launch the system. Use at home still required research staff."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41586-025-09127-3",
+     "where": "Figures 1 and 3 and supplementary videos identifying T15",
+     "pmid": "40506548",
+     "disputes": [],
+     "kind": "Voice synthesis study",
+     "date": "2025-06-12",
+     "finding": "The same participant could vary the intonation of a computer-generated voice in real time, including making a sentence sound like a question.",
+     "limit": "This demonstration tested control of synthetic speech. It did not establish that the participant could use that system alone at home."
+    },
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  },
+  {
+   "id": "sensation",
+   "part": "limits",
+   "text": " The studies assessed communication and computer control. They did not establish recovery of sensation.",
+   "basis": "interpretation",
+   "check": "Which abilities did the researchers actually measure?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+     "where": "Methods and Figure 4A. Participant code in the accompanying Dryad record, doi:10.5061/dryad.dncjsxm85",
+     "pmid": "39141853",
+     "disputes": [],
+     "kind": "Researcher-assisted home sessions",
+     "date": "2024-08-14",
+     "finding": "The participant communicated in conversation mode for 248.3 hours across 72 home sessions. The system turned attempts to speak into text.",
+     "limit": "A researcher had to connect and launch the system. Use at home still required research staff."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41586-025-09127-3",
+     "where": "Figures 1 and 3 and supplementary videos identifying T15",
+     "pmid": "40506548",
+     "disputes": [],
+     "kind": "Voice synthesis study",
+     "date": "2025-06-12",
+     "finding": "The same participant could vary the intonation of a computer-generated voice in real time, including making a sentence sound like a question.",
+     "limit": "This demonstration tested control of synthetic speech. It did not establish that the participant could use that system alone at home."
+    },
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41591-026-04414-6",
+     "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+     "pmid": "42297978",
+     "disputes": [],
+     "kind": "Long-term home use",
+     "date": "2026-06-15",
+     "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+     "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "date": "2024-08-14",
+   "kind": "Researcher-assisted home sessions",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314132",
+   "where": "Methods and Figure 4A. Participant code in the accompanying Dryad record, doi:10.5061/dryad.dncjsxm85",
+   "finding": "The participant communicated in conversation mode for 248.3 hours across 72 home sessions. The system turned attempts to speak into text.",
+   "limit": "A researcher had to connect and launch the system. Use at home still required research staff."
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "Voice synthesis study",
+   "url": "https://www.nature.com/articles/s41586-025-09127-3",
+   "where": "Figures 1 and 3 and supplementary videos identifying T15",
+   "finding": "The same participant could vary the intonation of a computer-generated voice in real time, including making a sentence sound like a question.",
+   "limit": "This demonstration tested control of synthetic speech. It did not establish that the participant could use that system alone at home."
+  },
+  {
+   "date": "2026-06-15",
+   "kind": "Long-term home use",
+   "url": "https://www.nature.com/articles/s41591-026-04414-6",
+   "where": "Results, Figures 1d–e and 2a–b, 2e, and Cursor control, Figure 3b",
+   "finding": "T15 could start sessions at home with care partner help from day 281. The researchers enabled cursor control on day 358. The 3,801 hours logged across all personal sessions include idle time.",
+   "limit": "The system decoded 99.2% of words correctly when T15 attempted to say words shown on screen. In personal use, T15 rated 53.3% of 183,060 sentences completely correct on the first attempt and edited a further 12.9%. These measures use different tasks and units."
+  }
+ ],
+ "next_question": "Have other participants achieved home use without research staff, and how was everyday communication measured?",
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "speech-bci",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 94,
+  "read": 51,
+  "report_results": 6,
+  "cited": 3,
+  "set_aside": {
+   "About a different group of patients": 38,
+   "About something else": 5
+  }
+ }
+}

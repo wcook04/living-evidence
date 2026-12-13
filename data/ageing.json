@@ -1,0 +1,258 @@
+{
+ "id": "ageing",
+ "kind": "research",
+ "status": "answer",
+ "question": "Did people in CALERIE live longer, and what harms did researchers detect?",
+ "subject": "Calorie restriction and human ageing in CALERIE",
+ "short_name": "Eating fewer calories to slow ageing",
+ "stage": 2,
+ "tone": "early",
+ "one_line": "One blood test suggested slower ageing. Longer life remains unproven.",
+ "dated": "2026-12-13",
+ "passages": [
+  {
+   "id": "survival",
+   "part": "answer",
+   "text": "Longer life remains unproven.",
+   "basis": "interpretation",
+   "check": "Did any of these analyses measure how long people lived?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10148951/",
+     "where": "Waziry et al., Results, intention-to-treat analysis and Supplementary Table S4",
+     "pmid": "37118425",
+     "disputes": [],
+     "kind": "Post hoc biomarker analysis",
+     "date": "2023-02-09",
+     "finding": "Researchers analysed blood DNA methylation in 197 participants with at least one follow-up sample. DunedinPACE indicated a 2–3% slower pace of ageing on average with calorie restriction. Neither PhenoAge nor GrimAge showed a statistically significant difference in change between groups.",
+     "limit": "The percentage describes a change in a biomarker. It cannot tell us how many extra years anyone lived or stayed free of disease."
+    },
+    {
+     "id": "event-1",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991370/",
+     "where": "Romashkan et al., Results, sections on excessive bone loss and falling haematocrit and Table 1",
+     "pmid": "26992237",
+     "disputes": [],
+     "kind": "Trial safety report",
+     "date": "2016-03-15",
+     "finding": "Among 143 people in the calorie restriction group, one permanently stopped the intervention after excessive bone loss and two after persistent falls in the fraction of blood made up of red cells. Overall adverse event rates showed no statistically significant difference between groups. Bone mineral density was significantly lower at the lumbar spine, hip and femoral neck at 12 and 24 months compared with controls.",
+     "limit": "The three withdrawals record individual safety decisions. They cannot by themselves establish how much calorie restriction changed the risk of either problem."
+    },
+    {
+     "id": "event-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41825741/",
+     "where": "Journal of Nutrition, PMID 41825741, abstract, Methods and Results",
+     "pmid": "41825741",
+     "disputes": [],
+     "kind": "Blood safety analysis",
+     "date": "2026-03-11",
+     "finding": "In 218 participants, the researchers found no statistically significant difference between groups in how haemoglobin, haematocrit or hepcidin changed over time. Two red-cell measures, mean cell volume and mean cell haemoglobin, did differ. Anaemia prevalence exceeded 5% in both groups at each assessment.",
+     "limit": "Group averages can coexist with individual safety concerns. The paper's text and its Table 3 disagree on whether serum iron differed. Both groups received iron-containing supplements, which limits what this analysis can tell us about other settings."
+    }
+   ]
+  },
+  {
+   "id": "biomarkers",
+   "part": "answer",
+   "text": " One blood test suggested a 2–3% slower pace of ageing. Two other measures showed no clear difference between groups.",
+   "basis": "report",
+   "check": "Which of the three measures changed, and what does it measure?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10148951/",
+     "where": "Waziry et al., Results, intention-to-treat analysis and Supplementary Table S4",
+     "pmid": "37118425",
+     "disputes": [],
+     "kind": "Post hoc biomarker analysis",
+     "date": "2023-02-09",
+     "finding": "Researchers analysed blood DNA methylation in 197 participants with at least one follow-up sample. DunedinPACE indicated a 2–3% slower pace of ageing on average with calorie restriction. Neither PhenoAge nor GrimAge showed a statistically significant difference in change between groups.",
+     "limit": "The percentage describes a change in a biomarker. It cannot tell us how many extra years anyone lived or stayed free of disease."
+    }
+   ]
+  },
+  {
+   "id": "stops",
+   "part": "answer",
+   "text": " During the trial, three people permanently stopped calorie restriction for safety reasons.",
+   "basis": "report",
+   "check": "How many people permanently stopped the intervention for safety reasons?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991370/",
+     "where": "Romashkan et al., Results, sections on excessive bone loss and falling haematocrit and Table 1",
+     "pmid": "26992237",
+     "disputes": [],
+     "kind": "Trial safety report",
+     "date": "2016-03-15",
+     "finding": "Among 143 people in the calorie restriction group, one permanently stopped the intervention after excessive bone loss and two after persistent falls in the fraction of blood made up of red cells. Overall adverse event rates showed no statistically significant difference between groups. Bone mineral density was significantly lower at the lumbar spine, hip and femoral neck at 12 and 24 months compared with controls.",
+     "limit": "The three withdrawals record individual safety decisions. They cannot by themselves establish how much calorie restriction changed the risk of either problem."
+    }
+   ]
+  },
+  {
+   "id": "trial",
+   "part": "limits",
+   "text": "All three reports draw on the same two-year trial in healthy adults without obesity.",
+   "basis": "comparison",
+   "check": "Which reports draw on the same trial, and how do the analysis samples differ?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991370/",
+     "where": "Romashkan et al., Results, sections on excessive bone loss and falling haematocrit and Table 1",
+     "pmid": "26992237",
+     "disputes": [],
+     "kind": "Trial safety report",
+     "date": "2016-03-15",
+     "finding": "Among 143 people in the calorie restriction group, one permanently stopped the intervention after excessive bone loss and two after persistent falls in the fraction of blood made up of red cells. Overall adverse event rates showed no statistically significant difference between groups. Bone mineral density was significantly lower at the lumbar spine, hip and femoral neck at 12 and 24 months compared with controls.",
+     "limit": "The three withdrawals record individual safety decisions. They cannot by themselves establish how much calorie restriction changed the risk of either problem."
+    },
+    {
+     "id": "event-2",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10148951/",
+     "where": "Waziry et al., Results, intention-to-treat analysis and Supplementary Table S4",
+     "pmid": "37118425",
+     "disputes": [],
+     "kind": "Post hoc biomarker analysis",
+     "date": "2023-02-09",
+     "finding": "Researchers analysed blood DNA methylation in 197 participants with at least one follow-up sample. DunedinPACE indicated a 2–3% slower pace of ageing on average with calorie restriction. Neither PhenoAge nor GrimAge showed a statistically significant difference in change between groups.",
+     "limit": "The percentage describes a change in a biomarker. It cannot tell us how many extra years anyone lived or stayed free of disease."
+    },
+    {
+     "id": "event-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41825741/",
+     "where": "Journal of Nutrition, PMID 41825741, abstract, Methods and Results",
+     "pmid": "41825741",
+     "disputes": [],
+     "kind": "Blood safety analysis",
+     "date": "2026-03-11",
+     "finding": "In 218 participants, the researchers found no statistically significant difference between groups in how haemoglobin, haematocrit or hepcidin changed over time. Two red-cell measures, mean cell volume and mean cell haemoglobin, did differ. Anaemia prevalence exceeded 5% in both groups at each assessment.",
+     "limit": "Group averages can coexist with individual safety concerns. The paper's text and its Table 3 disagree on whether serum iron differed. Both groups received iron-containing supplements, which limits what this analysis can tell us about other settings."
+    }
+   ]
+  },
+  {
+   "id": "follow-up",
+   "part": "limits",
+   "text": " The 2026 paper revisits those two years. It adds no years of follow-up.",
+   "basis": "report",
+   "check": "When were the blood samples collected, and when was the paper published?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41825741/",
+     "where": "Journal of Nutrition, PMID 41825741, abstract, Methods and Results",
+     "pmid": "41825741",
+     "disputes": [],
+     "kind": "Blood safety analysis",
+     "date": "2026-03-11",
+     "finding": "In 218 participants, the researchers found no statistically significant difference between groups in how haemoglobin, haematocrit or hepcidin changed over time. Two red-cell measures, mean cell volume and mean cell haemoglobin, did differ. Anaemia prevalence exceeded 5% in both groups at each assessment.",
+     "limit": "Group averages can coexist with individual safety concerns. The paper's text and its Table 3 disagree on whether serum iron differed. Both groups received iron-containing supplements, which limits what this analysis can tell us about other settings."
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "part": "limits",
+   "text": " These results cannot establish a survival benefit or rule out rare or delayed harms.",
+   "basis": "interpretation",
+   "check": "What could a two-year trial miss?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991370/",
+     "where": "Romashkan et al., Results, sections on excessive bone loss and falling haematocrit and Table 1",
+     "pmid": "26992237",
+     "disputes": [],
+     "kind": "Trial safety report",
+     "date": "2016-03-15",
+     "finding": "Among 143 people in the calorie restriction group, one permanently stopped the intervention after excessive bone loss and two after persistent falls in the fraction of blood made up of red cells. Overall adverse event rates showed no statistically significant difference between groups. Bone mineral density was significantly lower at the lumbar spine, hip and femoral neck at 12 and 24 months compared with controls.",
+     "limit": "The three withdrawals record individual safety decisions. They cannot by themselves establish how much calorie restriction changed the risk of either problem."
+    },
+    {
+     "id": "event-2",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10148951/",
+     "where": "Waziry et al., Results, intention-to-treat analysis and Supplementary Table S4",
+     "pmid": "37118425",
+     "disputes": [],
+     "kind": "Post hoc biomarker analysis",
+     "date": "2023-02-09",
+     "finding": "Researchers analysed blood DNA methylation in 197 participants with at least one follow-up sample. DunedinPACE indicated a 2–3% slower pace of ageing on average with calorie restriction. Neither PhenoAge nor GrimAge showed a statistically significant difference in change between groups.",
+     "limit": "The percentage describes a change in a biomarker. It cannot tell us how many extra years anyone lived or stayed free of disease."
+    },
+    {
+     "id": "event-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41825741/",
+     "where": "Journal of Nutrition, PMID 41825741, abstract, Methods and Results",
+     "pmid": "41825741",
+     "disputes": [],
+     "kind": "Blood safety analysis",
+     "date": "2026-03-11",
+     "finding": "In 218 participants, the researchers found no statistically significant difference between groups in how haemoglobin, haematocrit or hepcidin changed over time. Two red-cell measures, mean cell volume and mean cell haemoglobin, did differ. Anaemia prevalence exceeded 5% in both groups at each assessment.",
+     "limit": "Group averages can coexist with individual safety concerns. The paper's text and its Table 3 disagree on whether serum iron differed. Both groups received iron-containing supplements, which limits what this analysis can tell us about other settings."
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "date": "2016-03-15",
+   "kind": "Trial safety report",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991370/",
+   "where": "Romashkan et al., Results, sections on excessive bone loss and falling haematocrit and Table 1",
+   "finding": "Among 143 people in the calorie restriction group, one permanently stopped the intervention after excessive bone loss and two after persistent falls in the fraction of blood made up of red cells. Overall adverse event rates showed no statistically significant difference between groups. Bone mineral density was significantly lower at the lumbar spine, hip and femoral neck at 12 and 24 months compared with controls.",
+   "limit": "The three withdrawals record individual safety decisions. They cannot by themselves establish how much calorie restriction changed the risk of either problem."
+  },
+  {
+   "date": "2023-02-09",
+   "kind": "Post hoc biomarker analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10148951/",
+   "where": "Waziry et al., Results, intention-to-treat analysis and Supplementary Table S4",
+   "finding": "Researchers analysed blood DNA methylation in 197 participants with at least one follow-up sample. DunedinPACE indicated a 2–3% slower pace of ageing on average with calorie restriction. Neither PhenoAge nor GrimAge showed a statistically significant difference in change between groups.",
+   "limit": "The percentage describes a change in a biomarker. It cannot tell us how many extra years anyone lived or stayed free of disease."
+  },
+  {
+   "date": "2026-03-11",
+   "kind": "Blood safety analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41825741/",
+   "where": "Journal of Nutrition, PMID 41825741, abstract, Methods and Results",
+   "finding": "In 218 participants, the researchers found no statistically significant difference between groups in how haemoglobin, haematocrit or hepcidin changed over time. Two red-cell measures, mean cell volume and mean cell haemoglobin, did differ. Anaemia prevalence exceeded 5% in both groups at each assessment.",
+   "limit": "Group averages can coexist with individual safety concerns. The paper's text and its Table 3 disagree on whether serum iron differed. Both groups received iron-containing supplements, which limits what this analysis can tell us about other settings."
+  }
+ ],
+ "next_question": "Will long-term follow-up measure disease or survival in these participants?",
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "ageing-safety",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "ageing-calerie",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 34,
+  "read": 33,
+  "report_results": 12,
+  "cited": 3,
+  "set_aside": {
+   "About a different group of patients": 1
+  }
+ }
+}

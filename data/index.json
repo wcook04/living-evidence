@@ -1,0 +1,694 @@
+{
+ "built": "2026-12-13",
+ "questions": [
+  {
+   "id": "gbm",
+   "kind": "clinical",
+   "status": "answer",
+   "question": "Did the later trial confirm that people with recurrent glioblastoma lived longer on regorafenib than on lomustine?",
+   "condition": "Glioblastoma",
+   "compound": "Regorafenib",
+   "covers": "People whose glioblastoma has come back after treatment.",
+   "compared_with": "Lomustine, a chemotherapy drug.",
+   "short_name": "Regorafenib for glioblastoma that has come back",
+   "stage": 3,
+   "tone": "not_confirmed",
+   "one_line": "A second, larger trial did not confirm that people lived longer.",
+   "dated": "2026-04-14",
+   "first_sentence": "The later GBM AGILE comparison did not confirm the survival advantage suggested by REGOMA for recurrent glioblastoma.",
+   "sentences": 3,
+   "versions": 5,
+   "first_dated": "2018-12-03",
+   "paper_counts": {
+    "found": 836,
+    "read": 101,
+    "report_results": 25,
+    "cited": 2,
+    "set_aside": {
+     "About a different group of patients": 281,
+     "About a different drug": 218,
+     "Laboratory or animal work": 207,
+     "About something else": 29
+    }
+   }
+  },
+  {
+   "id": "her2",
+   "kind": "clinical",
+   "status": "answer",
+   "question": "What did the two trials of trastuzumab deruxtecan show in advanced HER2-low breast cancer?",
+   "condition": "HER2-low breast cancer",
+   "compound": "Trastuzumab deruxtecan",
+   "covers": "People with HER2-low breast cancer that has spread or cannot be removed by surgery.",
+   "compared_with": "Chemotherapy chosen by each person's doctor.",
+   "short_name": "Trastuzumab deruxtecan for HER2-low breast cancer",
+   "stage": 3,
+   "tone": "benefit",
+   "one_line": "In one of the two trials people lived a median 22.9 months, against 16.8 on chemotherapy. 45 of 371 developed lung injury.",
+   "dated": "2025-10-16",
+   "first_sentence": "With longer follow-up in DESTINY-Breast04 after prior chemotherapy, median survival was 22.9 months with trastuzumab deruxtecan versus 16.8 with chemotherapy.",
+   "sentences": 9,
+   "versions": 4,
+   "first_dated": "2022-06-05",
+   "paper_counts": {
+    "found": 571,
+    "read": 475,
+    "report_results": 70,
+    "cited": 3,
+    "set_aside": {
+     "About a different drug": 15,
+     "Laboratory or animal work": 7,
+     "About something else": 15,
+     "About a different group of patients": 59
+    }
+   }
+  },
+  {
+   "id": "rectal",
+   "kind": "clinical",
+   "status": "answer",
+   "question": "How many people with dMMR rectal cancer had a sustained complete clinical response to dostarlimab at 12 months?",
+   "condition": "Rectal cancer",
+   "compound": "Dostarlimab",
+   "covers": "Adults with untreated stage II or III rectal cancer whose tumour is dMMR or MSI-H.",
+   "compared_with": "Nothing. Everyone in the studies received the drug.",
+   "short_name": "Dostarlimab for dMMR rectal cancer",
+   "stage": 1,
+   "tone": "early",
+   "one_line": "54 of 116 people had a complete response lasting 12 months, by central review.",
+   "dated": "2026-10-25",
+   "first_sentence": "A separate study, AZUR-1, assessed whether a clinical complete response was sustained at 12 months. The clock started at the first assessment showing that response after the last dose.",
+   "sentences": 6,
+   "versions": 3,
+   "first_dated": "2022-06-05",
+   "paper_counts": {
+    "found": 100,
+    "read": 77,
+    "report_results": 12,
+    "cited": 3,
+    "set_aside": {
+     "About a different group of patients": 17,
+     "About a different drug": 5,
+     "About something else": 1
+    }
+   }
+  },
+  {
+   "id": "sintilimab",
+   "kind": "clinical",
+   "status": "none",
+   "question": "What was reported for Sintilimab in Rectal cancer?",
+   "condition": "Rectal cancer",
+   "compound": "Sintilimab",
+   "covers": "Adults with untreated stage II or III rectal cancer whose tumour is dMMR or MSI-H.",
+   "compared_with": "Nothing. Everyone in the studies received the drug.",
+   "short_name": "Sintilimab for dMMR rectal cancer",
+   "paper_counts": {
+    "found": 98,
+    "read": 55,
+    "report_results": 5,
+    "cited": 0,
+    "set_aside": {
+     "About a different group of patients": 33,
+     "About a different drug": 10
+    }
+   }
+  },
+  {
+   "id": "ageing",
+   "kind": "research",
+   "status": "answer",
+   "question": "Did people in CALERIE live longer, and what harms did researchers detect?",
+   "subject": "Calorie restriction and human ageing in CALERIE",
+   "short_name": "Eating fewer calories to slow ageing",
+   "stage": 2,
+   "tone": "early",
+   "one_line": "One blood test suggested slower ageing. Longer life remains unproven.",
+   "dated": "2026-12-13",
+   "first_sentence": "Longer life remains unproven.",
+   "sentences": 6,
+   "reports": 3,
+   "first_dated": "2016-03-15",
+   "paper_counts": {
+    "found": 34,
+    "read": 33,
+    "report_results": 12,
+    "cited": 3,
+    "set_aside": {
+     "About a different group of patients": 1
+    }
+   }
+  },
+  {
+   "id": "hex-360",
+   "kind": "research",
+   "status": "answer",
+   "question": "Has Hexagon Bio reported what happened to patients who received HEX-360?",
+   "subject": "HEX-360, Hexagon Bio’s HER2-targeted candidate for solid tumours",
+   "short_name": "HEX-360, a new drug aimed at HER2",
+   "stage": 0,
+   "tone": "early",
+   "one_line": "Tested in animals only. No results in people yet.",
+   "dated": "2026-12-13",
+   "first_sentence": "The sources checked through 13 December 2026 report preclinical findings only.",
+   "sentences": 5,
+   "reports": 8,
+   "first_dated": "2026-04-03",
+   "paper_counts": {
+    "found": 0,
+    "read": 0,
+    "report_results": 0,
+    "cited": 0,
+    "set_aside": {}
+   }
+  },
+  {
+   "id": "organ-preservation",
+   "kind": "research",
+   "status": "answer",
+   "question": "Have human-sized kidneys sustained life after cryogenic storage?",
+   "subject": "Organ preservation and transplant outcomes",
+   "short_name": "Freezing kidneys for transplant",
+   "stage": 0,
+   "tone": "early",
+   "one_line": "Stored rat kidneys kept rats alive for 30 days. For human-sized kidneys the question is still open.",
+   "dated": "2026-12-13",
+   "first_sentence": "These studies leave that question open.",
+   "sentences": 5,
+   "reports": 4,
+   "first_dated": "2019-09-09",
+   "paper_counts": {
+    "found": 47,
+    "read": 34,
+    "report_results": 10,
+    "cited": 3,
+    "set_aside": {
+     "About a different group of patients": 13
+    }
+   }
+  },
+  {
+   "id": "rentosertib",
+   "kind": "research",
+   "status": "answer",
+   "question": "Has a drug designed with AI reached human trials, and what did those trials show?",
+   "subject": "Rentosertib for idiopathic pulmonary fibrosis",
+   "short_name": "Rentosertib, a drug designed with AI, for lung fibrosis",
+   "stage": 2,
+   "tone": "early",
+   "one_line": "It reached trials in patients. One dose group showed a short-term gain in lung function.",
+   "dated": "2026-12-13",
+   "first_sentence": "Yes. Researchers used AI to help identify a target and design rentosertib.",
+   "sentences": 7,
+   "reports": 4,
+   "first_dated": "2024-03-08",
+   "paper_counts": {
+    "found": 16,
+    "read": 13,
+    "report_results": 3,
+    "cited": 2,
+    "set_aside": {
+     "About something else": 1,
+     "Laboratory or animal work": 2
+    }
+   }
+  },
+  {
+   "id": "speech-bci",
+   "kind": "research",
+   "status": "answer",
+   "question": "Could someone with ALS use the implant to communicate at home without a researcher present?",
+   "subject": "Using a speech brain-computer interface at home with ALS",
+   "short_name": "A brain implant that turns attempted speech into text",
+   "stage": 1,
+   "tone": "early",
+   "one_line": "One person with ALS used it at home with no researcher present.",
+   "dated": "2026-12-13",
+   "first_sentence": "Yes, for one participant.",
+   "sentences": 7,
+   "reports": 3,
+   "first_dated": "2024-08-14",
+   "paper_counts": {
+    "found": 94,
+    "read": 51,
+    "report_results": 6,
+    "cited": 3,
+    "set_aside": {
+     "About a different group of patients": 38,
+     "About something else": 5
+    }
+   }
+  }
+ ],
+ "stages": [
+  "Animals and the lab",
+  "People, with no comparison group",
+  "One trial against a comparison group",
+  "Two trials against a comparison group"
+ ],
+ "tones": {
+  "benefit": "Trials showed a benefit",
+  "not_confirmed": "A later trial did not confirm it",
+  "early": "Too early to say"
+ },
+ "names": {
+  "AI drug discovery": [
+   "rentosertib"
+  ],
+  "AI-designed drug": [
+   "rentosertib"
+  ],
+  "ALS": [
+   "speech-bci"
+  ],
+  "AZUR-1": [
+   "rectal"
+  ],
+  "Ado-trastuzumab emtansine": [
+   "her2"
+  ],
+  "Amyotrophic lateral sclerosis": [
+   "speech-bci"
+  ],
+  "BAY 73-4506": [
+   "gbm"
+  ],
+  "BCI": [
+   "speech-bci"
+  ],
+  "BCIs": [
+   "speech-bci"
+  ],
+  "BrainGate": [
+   "speech-bci"
+  ],
+  "BrainGate2": [
+   "speech-bci"
+  ],
+  "Breast cancer": [
+   "her2"
+  ],
+  "CALERIE": [
+   "ageing"
+  ],
+  "CALERIE 2": [
+   "ageing"
+  ],
+  "CCNU": [
+   "gbm"
+  ],
+  "Calorie restriction and human ageing in CALERIE": [
+   "ageing"
+  ],
+  "DB04": [
+   "her2"
+  ],
+  "DB06": [
+   "her2"
+  ],
+  "DESTINY-Breast04": [
+   "her2"
+  ],
+  "DESTINY-Breast06": [
+   "her2"
+  ],
+  "DS-8201": [
+   "her2"
+  ],
+  "DS-8201a": [
+   "her2"
+  ],
+  "Dostarlimab": [
+   "rectal"
+  ],
+  "DunedinPACE": [
+   "ageing"
+  ],
+  "Enhertu": [
+   "her2"
+  ],
+  "Enhertu + pertuzumab": [
+   "her2"
+  ],
+  "GBM": [
+   "gbm"
+  ],
+  "GBM AGILE": [
+   "gbm"
+  ],
+  "GSK4057190": [
+   "rectal"
+  ],
+  "Glioblastoma": [
+   "gbm"
+  ],
+  "GrimAge": [
+   "ageing"
+  ],
+  "HER2": [
+   "her2",
+   "hex-360"
+  ],
+  "HER2 ADC": [
+   "her2",
+   "hex-360"
+  ],
+  "HER2 antibody-drug conjugate": [
+   "her2",
+   "hex-360"
+  ],
+  "HER2 low": [
+   "her2"
+  ],
+  "HER2 low breast cancer": [
+   "her2"
+  ],
+  "HER2-low": [
+   "her2"
+  ],
+  "HER2-low breast cancer": [
+   "her2"
+  ],
+  "HER2-low metastatic breast cancer": [
+   "her2"
+  ],
+  "HER2-positive": [
+   "her2"
+  ],
+  "HER2-ultralow": [
+   "her2"
+  ],
+  "HEX 360": [
+   "hex-360"
+  ],
+  "HEX-360": [
+   "hex-360"
+  ],
+  "HEX-360, Hexagon Bio’s HER2-targeted candidate for solid tumours": [
+   "hex-360"
+  ],
+  "HEX360": [
+   "hex-360"
+  ],
+  "Hexagon Bio": [
+   "hex-360"
+  ],
+  "IBI308": [
+   "sintilimab"
+  ],
+  "INS018_055": [
+   "rentosertib"
+  ],
+  "IPF": [
+   "rentosertib"
+  ],
+  "ISM001-055": [
+   "rentosertib"
+  ],
+  "Idiopathic pulmonary fibrosis": [
+   "rentosertib"
+  ],
+  "Jemperli": [
+   "rectal"
+  ],
+  "Lomustine": [
+   "gbm"
+  ],
+  "MSI-H rectal cancer": [
+   "rectal",
+   "sintilimab"
+  ],
+  "MSK dostarlimab study": [
+   "rectal"
+  ],
+  "NCT00427193": [
+   "ageing"
+  ],
+  "NCT00912041": [
+   "speech-bci"
+  ],
+  "NCT05154240": [
+   "rentosertib"
+  ],
+  "NCT05938920": [
+   "rentosertib"
+  ],
+  "NCT07687459": [
+   "rentosertib"
+  ],
+  "Organ preservation and transplant outcomes": [
+   "organ-preservation"
+  ],
+  "PD-1 blockade": [
+   "rectal",
+   "sintilimab"
+  ],
+  "PMID:38459338": [
+   "rentosertib"
+  ],
+  "PMID:40461817": [
+   "rentosertib"
+  ],
+  "PMID:41780642": [
+   "her2"
+  ],
+  "PMID:42115887": [
+   "rentosertib"
+  ],
+  "PMID:42297978": [
+   "speech-bci"
+  ],
+  "PMID:42706338": [
+   "rentosertib"
+  ],
+  "PhenoAge": [
+   "ageing"
+  ],
+  "REGOMA": [
+   "gbm"
+  ],
+  "Rectal cancer": [
+   "rectal",
+   "sintilimab"
+  ],
+  "Regorafenib": [
+   "gbm"
+  ],
+  "Regorafenib versus lomustine": [
+   "gbm"
+  ],
+  "Regorafenib vs lomustine": [
+   "gbm"
+  ],
+  "Rentosertib": [
+   "rentosertib"
+  ],
+  "Rentosertib acetate": [
+   "rentosertib"
+  ],
+  "Rentosertib for idiopathic pulmonary fibrosis": [
+   "rentosertib"
+  ],
+  "Sintilimab": [
+   "sintilimab"
+  ],
+  "Sintilimab rectal study": [
+   "sintilimab"
+  ],
+  "Speech BCI": [
+   "speech-bci"
+  ],
+  "Speech neuroprosthesis": [
+   "speech-bci"
+  ],
+  "Stivarga": [
+   "gbm"
+  ],
+  "T-DM1": [
+   "her2"
+  ],
+  "T-DXd": [
+   "her2"
+  ],
+  "T15": [
+   "speech-bci"
+  ],
+  "TNIK": [
+   "rentosertib"
+  ],
+  "TSR-042": [
+   "rectal"
+  ],
+  "Trastuzumab": [
+   "her2"
+  ],
+  "Trastuzumab deruxtecan": [
+   "her2"
+  ],
+  "Using a speech brain-computer interface at home with ALS": [
+   "speech-bci"
+  ],
+  "aging": [
+   "ageing"
+  ],
+  "als": [
+   "speech-bci"
+  ],
+  "amyotrophic lateral sclerosis": [
+   "speech-bci"
+  ],
+  "brain computer interface": [
+   "speech-bci"
+  ],
+  "brain-computer interface": [
+   "speech-bci"
+  ],
+  "breast cancer": [
+   "her2"
+  ],
+  "caloric restriction": [
+   "ageing"
+  ],
+  "calorie restriction": [
+   "ageing"
+  ],
+  "cryonics": [
+   "organ-preservation"
+  ],
+  "cryopreservation": [
+   "organ-preservation"
+  ],
+  "dMMR rectal cancer": [
+   "rectal",
+   "sintilimab"
+  ],
+  "dostarlimab": [
+   "rectal"
+  ],
+  "dostarlimab-gxly": [
+   "rectal"
+  ],
+  "ending ageing": [
+   "ageing"
+  ],
+  "enhertu": [
+   "her2"
+  ],
+  "fam-trastuzumab deruxtecan-nxki": [
+   "her2"
+  ],
+  "gbm": [
+   "gbm"
+  ],
+  "healthspan": [
+   "ageing"
+  ],
+  "her2": [
+   "her2",
+   "hex-360"
+  ],
+  "her2-low": [
+   "her2"
+  ],
+  "her2-positive": [
+   "her2"
+  ],
+  "her2-ultralow": [
+   "her2"
+  ],
+  "hex-360": [
+   "hex-360"
+  ],
+  "https://clinicaltrials.gov/study/NCT00912041": [
+   "speech-bci"
+  ],
+  "https://clinicaltrials.gov/study/NCT02926222": [
+   "gbm"
+  ],
+  "https://clinicaltrials.gov/study/NCT04165772": [
+   "rectal"
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/41780642/": [
+   "her2"
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/42115887/": [
+   "rentosertib"
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/42297978/": [
+   "speech-bci"
+  ],
+  "https://pubmed.ncbi.nlm.nih.gov/42706338/": [
+   "rentosertib"
+  ],
+  "idiopathic pulmonary fibrosis": [
+   "rentosertib"
+  ],
+  "ipf": [
+   "rentosertib"
+  ],
+  "jemperli": [
+   "rectal"
+  ],
+  "kidney transplantation": [
+   "organ-preservation"
+  ],
+  "lifespan": [
+   "ageing"
+  ],
+  "liver transplantation": [
+   "organ-preservation"
+  ],
+  "lomustine": [
+   "gbm"
+  ],
+  "longevity": [
+   "ageing"
+  ],
+  "metastatic HER2-low breast cancer": [
+   "her2"
+  ],
+  "motor neurone disease": [
+   "speech-bci"
+  ],
+  "organ banking": [
+   "organ-preservation"
+  ],
+  "organ preservation": [
+   "organ-preservation"
+  ],
+  "rectal adenocarcinoma": [
+   "rectal",
+   "sintilimab"
+  ],
+  "recurrent GBM": [
+   "gbm"
+  ],
+  "recurrent glioblastoma": [
+   "gbm"
+  ],
+  "rentosertib": [
+   "rentosertib"
+  ],
+  "sintilimab": [
+   "sintilimab"
+  ],
+  "speech BCI": [
+   "speech-bci"
+  ],
+  "speech neuroprosthesis": [
+   "speech-bci"
+  ],
+  "speech-bci": [
+   "speech-bci"
+  ],
+  "tnik": [
+   "rentosertib"
+  ],
+  "trastuzumab": [
+   "her2"
+  ],
+  "vitrification": [
+   "organ-preservation"
+  ]
+ }
+}

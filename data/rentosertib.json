@@ -1,0 +1,257 @@
+{
+ "id": "rentosertib",
+ "kind": "research",
+ "status": "answer",
+ "question": "Has a drug designed with AI reached human trials, and what did those trials show?",
+ "subject": "Rentosertib for idiopathic pulmonary fibrosis",
+ "short_name": "Rentosertib, a drug designed with AI, for lung fibrosis",
+ "stage": 2,
+ "tone": "early",
+ "one_line": "It reached trials in patients. One dose group showed a short-term gain in lung function.",
+ "dated": "2026-12-13",
+ "passages": [
+  {
+   "id": "design",
+   "part": "answer",
+   "text": "Yes. Researchers used AI to help identify a target and design rentosertib.",
+   "basis": "report",
+   "check": "Which parts of the development process did the authors describe as AI-assisted?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38459338/",
+     "where": "Online publication date and abstract, NCT05154240",
+     "pmid": "38459338",
+     "disputes": [],
+     "kind": "Phase 1 report",
+     "date": "2024-03-08",
+     "finding": "The authors describe using AI in target selection and drug design. A randomised placebo-controlled trial of the candidate, then called INS018_055, enrolled 78 healthy volunteers to assess safety and tolerability.",
+     "limit": "Healthy volunteers cannot establish whether the drug helps people with pulmonary fibrosis."
+    }
+   ]
+  },
+  {
+   "id": "trials",
+   "part": "answer",
+   "text": " They tested it in healthy volunteers and then in people with idiopathic pulmonary fibrosis.",
+   "basis": "comparison",
+   "check": "Which trial enrolled healthy volunteers and which enrolled people with pulmonary fibrosis?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38459338/",
+     "where": "Online publication date and abstract, NCT05154240",
+     "pmid": "38459338",
+     "disputes": [],
+     "kind": "Phase 1 report",
+     "date": "2024-03-08",
+     "finding": "The authors describe using AI in target selection and drug design. A randomised placebo-controlled trial of the candidate, then called INS018_055, enrolled 78 healthy volunteers to assess safety and tolerability.",
+     "limit": "Healthy volunteers cannot establish whether the drug helps people with pulmonary fibrosis."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    }
+   ]
+  },
+  {
+   "id": "lung-function",
+   "part": "answer",
+   "text": " One dose group showed a promising short-term change in lung function.",
+   "basis": "report",
+   "check": "How many people contributed measurements to the secondary endpoint?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    },
+    {
+     "id": "event-3",
+     "url": "https://clinicaltrials.gov/study/NCT05938920?tab=results",
+     "where": "Results first posted 2025-12-02, record updated 2025-12-11. Outcome measures 1 and 3, participants analysed and absolute change in litres.",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Registry update for the same phase 2a analysis",
+     "date": "2025-12-11",
+     "finding": "In the same trial, forced vital capacity, the volume of air a person can forcefully breathe out after a full breath, was a secondary outcome. At week 12, the mean change from baseline was +98.4 mL in the 60 mg once-daily group and −20.3 mL with placebo.",
+     "limit": "The registry lists 10 of 18 and 14 of 17 participants respectively for these means. The +98.4 mL figure describes change within one group. Missing measurements and short follow-up limit interpretation."
+    }
+   ]
+  },
+  {
+   "id": "primary",
+   "part": "answer",
+   "text": " Safety was the main question in that trial.",
+   "basis": "report",
+   "check": "Which outcome did the investigators specify as primary?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    }
+   ]
+  },
+  {
+   "id": "follow-up",
+   "part": "limits",
+   "text": "The small, 12-week patient trial left long-term benefits and risks uncertain.",
+   "basis": "interpretation",
+   "check": "What can the length of follow-up and the missing measurements tell us?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    },
+    {
+     "id": "event-3",
+     "url": "https://clinicaltrials.gov/study/NCT05938920?tab=results",
+     "where": "Results first posted 2025-12-02, record updated 2025-12-11. Outcome measures 1 and 3, participants analysed and absolute change in litres.",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Registry update for the same phase 2a analysis",
+     "date": "2025-12-11",
+     "finding": "In the same trial, forced vital capacity, the volume of air a person can forcefully breathe out after a full breath, was a secondary outcome. At week 12, the mean change from baseline was +98.4 mL in the 60 mg once-daily group and −20.3 mL with placebo.",
+     "limit": "The registry lists 10 of 18 and 14 of 17 participants respectively for these means. The +98.4 mL figure describes change within one group. Missing measurements and short follow-up limit interpretation."
+    }
+   ]
+  },
+  {
+   "id": "stops",
+   "part": "limits",
+   "text": " Some participants stopped treatment because of liver problems.",
+   "basis": "report",
+   "check": "Why did some participants stop the study treatment?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    }
+   ]
+  },
+  {
+   "id": "method",
+   "part": "limits",
+   "text": " The trials compared the drug with placebo and cannot tell us whether AI outperforms other ways of developing drugs.",
+   "basis": "interpretation",
+   "check": "What did the control group receive, and which question can that comparison answer?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38459338/",
+     "where": "Online publication date and abstract, NCT05154240",
+     "pmid": "38459338",
+     "disputes": [],
+     "kind": "Phase 1 report",
+     "date": "2024-03-08",
+     "finding": "The authors describe using AI in target selection and drug design. A randomised placebo-controlled trial of the candidate, then called INS018_055, enrolled 78 healthy volunteers to assess safety and tolerability.",
+     "limit": "Healthy volunteers cannot establish whether the drug helps people with pulmonary fibrosis."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41591-025-03743-2",
+     "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+     "pmid": "40461817",
+     "disputes": [],
+     "kind": "Phase 2a report",
+     "date": "2025-06-03",
+     "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+     "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "date": "2024-03-08",
+   "kind": "Phase 1 report",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38459338/",
+   "where": "Online publication date and abstract, NCT05154240",
+   "finding": "The authors describe using AI in target selection and drug design. A randomised placebo-controlled trial of the candidate, then called INS018_055, enrolled 78 healthy volunteers to assess safety and tolerability.",
+   "limit": "Healthy volunteers cannot establish whether the drug helps people with pulmonary fibrosis."
+  },
+  {
+   "date": "2025-06-03",
+   "kind": "Phase 2a report",
+   "url": "https://www.nature.com/articles/s41591-025-03743-2",
+   "where": "NCT05938920, primary safety endpoint, Table 2 and note c, Figure 2a–b, Extended Data Figure 2a and its caption",
+   "finding": "The trial randomised 71 patients to three rentosertib regimens or placebo for 12 weeks. The primary outcome was at least one adverse event that started or worsened during follow-up. This occurred in 13/18 taking 30 mg once daily, 15/18 taking 30 mg twice daily, 15/18 taking 60 mg once daily and 12/17 on placebo. In Figure 2a, the observed mean change in forced vital capacity at week 12 was +98.4 mL with 60 mg once daily (10 of 18 assessed) and −20.3 mL with placebo (14 of 17 assessed).",
+   "limit": "Lung function was a secondary outcome with missing measurements. In Extended Data Figure 2a, the authors excluded one placebo participant and one taking 30 mg once daily because their screening and baseline measurements differed by more than 600 mL. The placebo mean change was then −62.3 mL among 13 participants. The mean for 60 mg once daily remained +98.4 mL. Figure 2b used a separate model to estimate missing values. Safety counts include events regardless of cause. The separate treatment-related classification included uncertain attribution. Seven of 54 participants on rentosertib stopped for liver injury or dysfunction."
+  },
+  {
+   "date": "2025-12-11",
+   "kind": "Registry update for the same phase 2a analysis",
+   "url": "https://clinicaltrials.gov/study/NCT05938920?tab=results",
+   "where": "Results first posted 2025-12-02, record updated 2025-12-11. Outcome measures 1 and 3, participants analysed and absolute change in litres.",
+   "finding": "In the same trial, forced vital capacity, the volume of air a person can forcefully breathe out after a full breath, was a secondary outcome. At week 12, the mean change from baseline was +98.4 mL in the 60 mg once-daily group and −20.3 mL with placebo.",
+   "limit": "The registry lists 10 of 18 and 14 of 17 participants respectively for these means. The +98.4 mL figure describes change within one group. Missing measurements and short follow-up limit interpretation."
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "Phase 3 registry update",
+   "url": "https://clinicaltrials.gov/study/NCT07687459",
+   "where": "First posted 2026-07-07, record updated 2026-10-13. Study dates, design and primary outcome.",
+   "finding": "The registry records a September 2026 start for a separate placebo-controlled trial of rentosertib. Its primary question is how quickly forced vital capacity declines over 52 weeks.",
+   "limit": "This version of the registry entry contains no results. Starting phase 3 leaves the benefit question open."
+  }
+ ],
+ "next_question": "Will a longer trial confirm benefit on its prespecified outcome and clarify the safety findings?",
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "rentosertib",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 16,
+  "read": 13,
+  "report_results": 3,
+  "cited": 2,
+  "set_aside": {
+   "About something else": 1,
+   "Laboratory or animal work": 2
+  }
+ }
+}

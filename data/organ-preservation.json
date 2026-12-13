@@ -1,0 +1,224 @@
+{
+ "id": "organ-preservation",
+ "kind": "research",
+ "status": "answer",
+ "question": "Have human-sized kidneys sustained life after cryogenic storage?",
+ "subject": "Organ preservation and transplant outcomes",
+ "short_name": "Freezing kidneys for transplant",
+ "stage": 0,
+ "tone": "early",
+ "one_line": "Stored rat kidneys kept rats alive for 30 days. For human-sized kidneys the question is still open.",
+ "dated": "2026-12-13",
+ "passages": [
+  {
+   "id": "function",
+   "part": "answer",
+   "text": "These studies leave that question open.",
+   "basis": "interpretation",
+   "check": "What would count as sustained function in a human-sized organ?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41467-023-38824-8",
+     "where": "Han et al., abstract and Results, Figure 7",
+     "pmid": "37296144",
+     "disputes": [],
+     "kind": "Rat transplant study",
+     "date": "2023-06-09",
+     "finding": "Rat kidneys spent up to 100 days in cryogenic storage. All rats that depended on these transplants survived the 30-day follow-up.",
+     "limit": "The 100 days refer to time in storage. The study followed recipients for 30 days and tested only rat kidneys."
+    },
+    {
+     "id": "event-4",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.756990v1.full",
+     "where": "Han et al., version 1, Figure 6b and 6e",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Pig transplant preprint",
+     "date": "2026-10-14",
+     "finding": "Cryopreserved pig kidneys comparable in size to human kidneys produced urine throughout the two hours after transplantation. At two hours, average filtration was far below that of fresh kidneys in this small, exploratory comparison of three preserved grafts with controls.",
+     "limit": "The team observed the transplants for only two hours. The study leaves long-term survival in pigs and transplant outcomes in humans unresolved."
+    }
+   ]
+  },
+  {
+   "id": "rat",
+   "part": "answer",
+   "text": " Cryopreserved rat kidneys sustained recipients for 30 days.",
+   "basis": "report",
+   "check": "How long were the kidneys stored, and how long did recipients survive under observation?",
+   "evidence": [
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41467-023-38824-8",
+     "where": "Han et al., abstract and Results, Figure 7",
+     "pmid": "37296144",
+     "disputes": [],
+     "kind": "Rat transplant study",
+     "date": "2023-06-09",
+     "finding": "Rat kidneys spent up to 100 days in cryogenic storage. All rats that depended on these transplants survived the 30-day follow-up.",
+     "limit": "The 100 days refer to time in storage. The study followed recipients for 30 days and tested only rat kidneys."
+    }
+   ]
+  },
+  {
+   "id": "pig",
+   "part": "answer",
+   "text": " A later preprint reported two hours of urine production from human-sized pig kidneys after transplant.",
+   "basis": "report",
+   "check": "What did the researchers measure during the two hours after transplant?",
+   "evidence": [
+    {
+     "id": "event-4",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.756990v1.full",
+     "where": "Han et al., version 1, Figure 6b and 6e",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Pig transplant preprint",
+     "date": "2026-10-14",
+     "finding": "Cryopreserved pig kidneys comparable in size to human kidneys produced urine throughout the two hours after transplantation. At two hours, average filtration was far below that of fresh kidneys in this small, exploratory comparison of three preserved grafts with controls.",
+     "limit": "The team observed the transplants for only two hours. The study leaves long-term survival in pigs and transplant outcomes in humans unresolved."
+    }
+   ]
+  },
+  {
+   "id": "liver",
+   "part": "answer",
+   "text": " The human transplant case involved a liver kept at body temperature.",
+   "basis": "report",
+   "check": "What temperature did the team use to preserve this liver?",
+   "evidence": [
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41587-022-01354-7",
+     "where": "Clavien et al., abstract and Figure 4",
+     "pmid": "35641829",
+     "disputes": [],
+     "kind": "Human transplant case report",
+     "date": "2022-05-31",
+     "finding": "One patient received a donor liver kept outside the body for three days. At one year the team reported no signs of liver damage.",
+     "limit": "The liver stayed at body temperature. This case provides no evidence about transplanting a cryogenically stored organ."
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "part": "limits",
+   "text": "The studies cover individual organs. None tested whether a person could be revived after cryogenic storage or whether memory and brain function would recover.",
+   "basis": "interpretation",
+   "check": "Which experiments involved whole recipients, and which involved organs outside the body?",
+   "evidence": [
+    {
+     "id": "event-1",
+     "url": "https://www.nature.com/articles/s41587-019-0223-y",
+     "where": "de Vries et al., abstract and Figures 2–3",
+     "pmid": "31501557",
+     "disputes": [],
+     "kind": "Human organs outside the body",
+     "date": "2019-09-09",
+     "finding": "Supercooling extended the time human donor livers remained viable outside the body by 27 hours.",
+     "limit": "The researchers simulated transplantation. No person received one of these livers in the study."
+    },
+    {
+     "id": "event-2",
+     "url": "https://www.nature.com/articles/s41587-022-01354-7",
+     "where": "Clavien et al., abstract and Figure 4",
+     "pmid": "35641829",
+     "disputes": [],
+     "kind": "Human transplant case report",
+     "date": "2022-05-31",
+     "finding": "One patient received a donor liver kept outside the body for three days. At one year the team reported no signs of liver damage.",
+     "limit": "The liver stayed at body temperature. This case provides no evidence about transplanting a cryogenically stored organ."
+    },
+    {
+     "id": "event-3",
+     "url": "https://www.nature.com/articles/s41467-023-38824-8",
+     "where": "Han et al., abstract and Results, Figure 7",
+     "pmid": "37296144",
+     "disputes": [],
+     "kind": "Rat transplant study",
+     "date": "2023-06-09",
+     "finding": "Rat kidneys spent up to 100 days in cryogenic storage. All rats that depended on these transplants survived the 30-day follow-up.",
+     "limit": "The 100 days refer to time in storage. The study followed recipients for 30 days and tested only rat kidneys."
+    },
+    {
+     "id": "event-4",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.756990v1.full",
+     "where": "Han et al., version 1, Figure 6b and 6e",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Pig transplant preprint",
+     "date": "2026-10-14",
+     "finding": "Cryopreserved pig kidneys comparable in size to human kidneys produced urine throughout the two hours after transplantation. At two hours, average filtration was far below that of fresh kidneys in this small, exploratory comparison of three preserved grafts with controls.",
+     "limit": "The team observed the transplants for only two hours. The study leaves long-term survival in pigs and transplant outcomes in humans unresolved."
+    }
+   ]
+  }
+ ],
+ "reports": [
+  {
+   "date": "2019-09-09",
+   "kind": "Human organs outside the body",
+   "url": "https://www.nature.com/articles/s41587-019-0223-y",
+   "where": "de Vries et al., abstract and Figures 2–3",
+   "finding": "Supercooling extended the time human donor livers remained viable outside the body by 27 hours.",
+   "limit": "The researchers simulated transplantation. No person received one of these livers in the study."
+  },
+  {
+   "date": "2022-05-31",
+   "kind": "Human transplant case report",
+   "url": "https://www.nature.com/articles/s41587-022-01354-7",
+   "where": "Clavien et al., abstract and Figure 4",
+   "finding": "One patient received a donor liver kept outside the body for three days. At one year the team reported no signs of liver damage.",
+   "limit": "The liver stayed at body temperature. This case provides no evidence about transplanting a cryogenically stored organ."
+  },
+  {
+   "date": "2023-06-09",
+   "kind": "Rat transplant study",
+   "url": "https://www.nature.com/articles/s41467-023-38824-8",
+   "where": "Han et al., abstract and Results, Figure 7",
+   "finding": "Rat kidneys spent up to 100 days in cryogenic storage. All rats that depended on these transplants survived the 30-day follow-up.",
+   "limit": "The 100 days refer to time in storage. The study followed recipients for 30 days and tested only rat kidneys."
+  },
+  {
+   "date": "2026-10-14",
+   "kind": "Pig transplant preprint",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.10.07.756990v1.full",
+   "where": "Han et al., version 1, Figure 6b and 6e",
+   "finding": "Cryopreserved pig kidneys comparable in size to human kidneys produced urine throughout the two hours after transplantation. At two hours, average filtration was far below that of fresh kidneys in this small, exploratory comparison of three preserved grafts with controls.",
+   "limit": "The team observed the transplants for only two hours. The study leaves long-term survival in pigs and transplant outcomes in humans unresolved."
+  }
+ ],
+ "next_question": "Do later reports show durable function and recipient survival beyond the short observation window?",
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "liver-normothermic",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "organ-preservation",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 47,
+  "read": 34,
+  "report_results": 10,
+  "cited": 3,
+  "set_aside": {
+   "About a different group of patients": 13
+  }
+ }
+}

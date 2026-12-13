@@ -1,0 +1,43 @@
+{
+ "id": "sintilimab",
+ "kind": "clinical",
+ "status": "none",
+ "question": "What was reported for Sintilimab in Rectal cancer?",
+ "condition": "Rectal cancer",
+ "compound": "Sintilimab",
+ "covers": "Adults with untreated stage II or III rectal cancer whose tumour is dMMR or MSI-H.",
+ "compared_with": "Nothing. Everyone in the studies received the drug.",
+ "short_name": "Sintilimab for dMMR rectal cancer",
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "rectal-sintilimab",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "rectal-dmmr",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 98,
+  "read": 55,
+  "report_results": 5,
+  "cited": 0,
+  "set_aside": {
+   "About a different group of patients": 33,
+   "About a different drug": 10
+  }
+ }
+}

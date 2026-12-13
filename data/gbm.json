@@ -1,0 +1,385 @@
+{
+ "id": "gbm",
+ "kind": "clinical",
+ "status": "answer",
+ "question": "Did the later trial confirm that people with recurrent glioblastoma lived longer on regorafenib than on lomustine?",
+ "condition": "Glioblastoma",
+ "compound": "Regorafenib",
+ "covers": "People whose glioblastoma has come back after treatment.",
+ "compared_with": "Lomustine, a chemotherapy drug.",
+ "short_name": "Regorafenib for glioblastoma that has come back",
+ "stage": 3,
+ "tone": "not_confirmed",
+ "one_line": "A second, larger trial did not confirm that people lived longer.",
+ "dated": "2026-04-14",
+ "passages": [
+  {
+   "id": "survival",
+   "part": "answer",
+   "text": "The later GBM AGILE comparison did not confirm the survival advantage suggested by REGOMA for recurrent glioblastoma.",
+   "basis": "comparison",
+   "check": "How did each trial estimate survival, and which patients entered the comparison?",
+   "evidence": [
+    {
+     "id": "reg-os",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30522967/",
+     "where": "Abstract, Findings",
+     "pmid": "30522967",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2018-12-03",
+     "study": "REGOMA",
+     "trial": "NCT02926222",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "assessed_by": "Phase II investigators",
+     "when": null,
+     "data_cutoff": null,
+     "result": "Hazard ratio 0.50, with 59 and 60 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    },
+    {
+     "id": "ag26-os",
+     "url": "https://ascopubs.org/doi/10.1200/JCO-25-01137",
+     "where": "Table 2, RD comparison",
+     "pmid": "41980234",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2026-04-14",
+     "study": "GBM AGILE",
+     "trial": "NCT03970447",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "assessed_by": "Adaptive platform investigators",
+     "when": null,
+     "data_cutoff": null,
+     "result": "Hazard ratio (posterior median) 1.07, with 127 and 128 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    },
+    {
+     "id": "ag26-uncertainty",
+     "url": "https://ascopubs.org/doi/10.1200/JCO-25-01137",
+     "where": "Table 2, RD comparison",
+     "pmid": "41980234",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2026-04-14",
+     "study": "GBM AGILE",
+     "trial": "NCT03970447",
+     "measured": "Uncertainty in the survival comparison",
+     "who": "Recurrent disease only",
+     "assessed_by": "Adaptive platform investigators",
+     "when": "Final analysis",
+     "data_cutoff": null,
+     "result": "The reported 95% credible interval is 0.81 to 1.42. This analysis did not establish superiority or equivalence."
+    }
+   ]
+  },
+  {
+   "id": "uncertainty",
+   "part": "limits",
+   "text": "Failure to establish superiority leaves uncertainty about the size and direction of the effect.",
+   "basis": "interpretation",
+   "check": "Which effects remain compatible with the uncertainty interval?",
+   "evidence": [
+    {
+     "id": "ag26-os",
+     "url": "https://ascopubs.org/doi/10.1200/JCO-25-01137",
+     "where": "Table 2, RD comparison",
+     "pmid": "41980234",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2026-04-14",
+     "study": "GBM AGILE",
+     "trial": "NCT03970447",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "assessed_by": "Adaptive platform investigators",
+     "when": null,
+     "data_cutoff": null,
+     "result": "Hazard ratio (posterior median) 1.07, with 127 and 128 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    },
+    {
+     "id": "ag26-uncertainty",
+     "url": "https://ascopubs.org/doi/10.1200/JCO-25-01137",
+     "where": "Table 2, RD comparison",
+     "pmid": "41980234",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2026-04-14",
+     "study": "GBM AGILE",
+     "trial": "NCT03970447",
+     "measured": "Uncertainty in the survival comparison",
+     "who": "Recurrent disease only",
+     "assessed_by": "Adaptive platform investigators",
+     "when": "Final analysis",
+     "data_cutoff": null,
+     "result": "The reported 95% credible interval is 0.81 to 1.42. This analysis did not establish superiority or equivalence."
+    }
+   ]
+  },
+  {
+   "id": "harms",
+   "part": "limits",
+   "text": " The REGOMA safety findings still matter.",
+   "basis": "interpretation",
+   "check": "Which trial reported these harms, and who was included in its safety analysis?",
+   "evidence": [
+    {
+     "id": "reg-safety",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30522967/",
+     "where": "Abstract, Findings, safety population",
+     "pmid": "30522967",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2018-12-03",
+     "study": "REGOMA",
+     "trial": "NCT02926222",
+     "measured": "Grade 3 or 4 treatment-related adverse events",
+     "who": "Treated safety population",
+     "assessed_by": "Investigators",
+     "when": "Reported phase II follow-up",
+     "data_cutoff": null,
+     "result": "A greater proportion had severe treatment-related adverse events with regorafenib than with lomustine."
+    }
+   ]
+  }
+ ],
+ "revisions": [
+  {
+   "id": "gbm-1",
+   "date": "2018-12-03",
+   "what": "First answer",
+   "why": "This was the first randomised result. The larger GBM AGILE trial had not reported yet.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30522967/",
+    "date": "2018-12-03",
+    "pmid": "30522967",
+    "trials": [
+     "NCT02926222"
+    ],
+    "role": "randomised phase II"
+   },
+   "changed": [],
+   "added": [],
+   "removed": [],
+   "first": {
+    "answer": "The phase II REGOMA comparison suggested longer survival with regorafenib than with lomustine for recurrent glioblastoma.",
+    "limits": "Severe treatment-related adverse events were more frequent with regorafenib. The signal needs confirmation."
+   }
+  },
+  {
+   "id": "gbm-2",
+   "date": "2022-09-21",
+   "what": "Warning added",
+   "why": "The sponsor of GBM AGILE announced publicly that the regorafenib arm had stopped. The announcement gave no result, so we added a warning to the answer.",
+   "report": {
+    "kind": "Sponsor statement",
+    "url": "https://www.gcaresearch.org/news/global-coalition-for-adaptive-research-announces-that-regorafenib-has-completed-follow-up-in-the-gbm-agile-trial-for-patients-with-glioblastoma/",
+    "date": "2022-09-21",
+    "pmid": null,
+    "trials": [
+     "NCT03970447"
+    ],
+    "role": "stopping signal"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "The phase II REGOMA comparison suggested longer survival with regorafenib than with lomustine for recurrent glioblastoma.",
+     "after": "REGOMA suggested a survival benefit. The GBM AGILE sponsor subsequently reported stopping enrolment to this arm for a low likelihood of sufficient benefit."
+    },
+    {
+     "part": "limits",
+     "before": "Severe treatment-related adverse events were more frequent with regorafenib. The signal needs confirmation.",
+     "after": "The notice supplies no specific effect estimate for recurrent disease. Keep the REGOMA toxicity caveat."
+    }
+   ],
+   "added": [],
+   "removed": []
+  },
+  {
+   "id": "gbm-3",
+   "date": "2023-11-10",
+   "what": "Answer rewritten",
+   "why": "A conference abstract gave the final analysis from GBM AGILE. It did not confirm the earlier survival result, so we rewrote the answer.",
+   "report": {
+    "kind": "Conference abstract",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10639248/",
+    "date": "2023-11-10",
+    "pmid": null,
+    "trials": [
+     "NCT03970447"
+    ],
+    "role": "conference analysis"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "REGOMA suggested a survival benefit. The GBM AGILE sponsor subsequently reported stopping enrolment to this arm for a low likelihood of sufficient benefit.",
+     "after": "The later GBM AGILE comparison did not confirm the survival advantage suggested by REGOMA for recurrent glioblastoma."
+    },
+    {
+     "part": "limits",
+     "before": "The notice supplies no specific effect estimate for recurrent disease. Keep the REGOMA toxicity caveat.",
+     "after": "Failure to establish superiority leaves uncertainty about the size and direction of the effect. The REGOMA safety findings still matter."
+    }
+   ],
+   "added": [
+    {
+     "id": "ag23-os",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "result": "Hazard ratio 1.12, with 126 and 128 people in the two groups",
+     "where": "CTNI-85, final analysis of recurrent disease"
+    }
+   ],
+   "removed": []
+  },
+  {
+   "id": "gbm-4",
+   "date": "2024-10-17",
+   "what": "Figures updated, answer the same",
+   "why": "A second conference abstract gave a slightly different group size and estimate from the first. Nobody has explained the difference, so we replaced the earlier figure and did not combine the two.",
+   "report": {
+    "kind": "Conference abstract",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11486114/",
+    "date": "2024-10-17",
+    "pmid": null,
+    "trials": [
+     "NCT03970447"
+    ],
+    "role": "conference analysis"
+   },
+   "changed": [],
+   "added": [
+    {
+     "id": "ag24-os",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "result": "Hazard ratio 1.08, with 127 and 128 people in the two groups",
+     "where": "OS09.7.A, recurrent disease final analysis"
+    }
+   ],
+   "removed": [
+    {
+     "id": "ag23-os",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "result": "Hazard ratio 1.12, with 126 and 128 people in the two groups",
+     "where": "CTNI-85, final analysis of recurrent disease"
+    }
+   ]
+  },
+  {
+   "id": "gbm-5",
+   "date": "2026-04-14",
+   "what": "Figures updated, answer the same",
+   "why": "The full paper was published with a more precise estimate. The answer already said the result was not confirmed, so the wording stayed and the cited figures were updated.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://ascopubs.org/doi/10.1200/JCO-25-01137",
+    "date": "2026-04-14",
+    "pmid": "41980234",
+    "trials": [
+     "NCT03970447"
+    ],
+    "role": "full report"
+   },
+   "changed": [],
+   "added": [
+    {
+     "id": "ag26-os",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "result": "Hazard ratio (posterior median) 1.07, with 127 and 128 people in the two groups",
+     "where": "Table 2, RD comparison"
+    },
+    {
+     "id": "ag26-uncertainty",
+     "measured": "Uncertainty in the survival comparison",
+     "who": "Recurrent disease only",
+     "result": "The reported 95% credible interval is 0.81 to 1.42. This analysis did not establish superiority or equivalence.",
+     "where": "Table 2, RD comparison"
+    }
+   ],
+   "removed": [
+    {
+     "id": "ag24-os",
+     "measured": "Overall survival hazard ratio",
+     "who": "Recurrent disease. Arm order is regorafenib, then lomustine.",
+     "result": "Hazard ratio 1.08, with 127 and 128 people in the two groups",
+     "where": "OS09.7.A, recurrent disease final analysis"
+    }
+   ]
+  }
+ ],
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "gbm",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   },
+   {
+    "name": "gbm-recurrent",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "gbm-regorafenib",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "gbm-rct",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   },
+   {
+    "name": "gbm-randomized",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   },
+   {
+    "name": "NCT03970447",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 836,
+  "read": 101,
+  "report_results": 25,
+  "cited": 2,
+  "set_aside": {
+   "About a different group of patients": 281,
+   "About a different drug": 218,
+   "Laboratory or animal work": 207,
+   "About something else": 29
+  }
+ }
+}

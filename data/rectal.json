@@ -1,0 +1,496 @@
+{
+ "id": "rectal",
+ "kind": "clinical",
+ "status": "answer",
+ "question": "How many people with dMMR rectal cancer had a sustained complete clinical response to dostarlimab at 12 months?",
+ "condition": "Rectal cancer",
+ "compound": "Dostarlimab",
+ "covers": "Adults with untreated stage II or III rectal cancer whose tumour is dMMR or MSI-H.",
+ "compared_with": "Nothing. Everyone in the studies received the drug.",
+ "short_name": "Dostarlimab for dMMR rectal cancer",
+ "stage": 1,
+ "tone": "early",
+ "one_line": "54 of 116 people had a complete response lasting 12 months, by central review.",
+ "dated": "2026-10-25",
+ "passages": [
+  {
+   "id": "clock",
+   "part": "answer",
+   "text": "A separate study, AZUR-1, assessed whether a clinical complete response was sustained at 12 months. The clock started at the first assessment showing that response after the last dose.",
+   "basis": "comparison",
+   "check": "Which assessment starts the 12-month clock?",
+   "evidence": [
+    {
+     "id": "az-central",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and notes",
+     "pmid": null,
+     "disputes": [
+      {
+       "note": "Verify the lower confidence limit with attributable FDA clarification before citing one interval.",
+       "readings": [
+        {
+         "source": "FDA prescribing information, supplement 015",
+         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+         "where": "Section 14.2, Table 13, central-review cCR12 row and footnote d",
+         "value": "47% (95% interval 37% to 56%), 54 of 116"
+        },
+        {
+         "source": "FDA approval announcement",
+         "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer",
+         "where": "Efficacy results paragraph, central-review evaluable patients",
+         "value": "47% (95% interval 27% to 56%), of 116"
+        }
+       ]
+      }
+     ],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "116 evaluable under central review criteria. 38 still immature.",
+     "assessed_by": "Independent central review",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "54 of 116 people (47%)"
+    },
+    {
+     "id": "az-local",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and accompanying analysis",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "144 evaluable under investigator criteria. The label does not say how many of the other 10 are still being followed.",
+     "assessed_by": "Investigators",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "98 of 144 people (68%)"
+    }
+   ]
+  },
+  {
+   "id": "central",
+   "part": "answer",
+   "text": " Central reviewers counted 54 of 116 evaluable participants",
+   "basis": "report",
+   "check": "Who could the independent team assess, and how do the two published intervals differ?",
+   "evidence": [
+    {
+     "id": "az-central",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and notes",
+     "pmid": null,
+     "disputes": [
+      {
+       "note": "Verify the lower confidence limit with attributable FDA clarification before citing one interval.",
+       "readings": [
+        {
+         "source": "FDA prescribing information, supplement 015",
+         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+         "where": "Section 14.2, Table 13, central-review cCR12 row and footnote d",
+         "value": "47% (95% interval 37% to 56%), 54 of 116"
+        },
+        {
+         "source": "FDA approval announcement",
+         "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer",
+         "where": "Efficacy results paragraph, central-review evaluable patients",
+         "value": "47% (95% interval 27% to 56%), of 116"
+        }
+       ]
+      }
+     ],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "116 evaluable under central review criteria. 38 still immature.",
+     "assessed_by": "Independent central review",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "54 of 116 people (47%)"
+    }
+   ]
+  },
+  {
+   "id": "investigators",
+   "part": "answer",
+   "text": " and investigators counted 98 of 144.",
+   "basis": "report",
+   "check": "How many patients could the trial investigators assess?",
+   "evidence": [
+    {
+     "id": "az-local",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and accompanying analysis",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "144 evaluable under investigator criteria. The label does not say how many of the other 10 are still being followed.",
+     "assessed_by": "Investigators",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "98 of 144 people (68%)"
+    }
+   ]
+  },
+  {
+   "id": "evaluable",
+   "part": "limits",
+   "text": "Eligibility for assessment differed. Some follow-up was incomplete.",
+   "basis": "comparison",
+   "check": "Why do the two teams have different denominators at the same cutoff?",
+   "evidence": [
+    {
+     "id": "az-central",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and notes",
+     "pmid": null,
+     "disputes": [
+      {
+       "note": "Verify the lower confidence limit with attributable FDA clarification before citing one interval.",
+       "readings": [
+        {
+         "source": "FDA prescribing information, supplement 015",
+         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+         "where": "Section 14.2, Table 13, central-review cCR12 row and footnote d",
+         "value": "47% (95% interval 37% to 56%), 54 of 116"
+        },
+        {
+         "source": "FDA approval announcement",
+         "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer",
+         "where": "Efficacy results paragraph, central-review evaluable patients",
+         "value": "47% (95% interval 27% to 56%), of 116"
+        }
+       ]
+      }
+     ],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "116 evaluable under central review criteria. 38 still immature.",
+     "assessed_by": "Independent central review",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "54 of 116 people (47%)"
+    },
+    {
+     "id": "az-local",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and accompanying analysis",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "144 evaluable under investigator criteria. The label does not say how many of the other 10 are still being followed.",
+     "assessed_by": "Investigators",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "98 of 144 people (68%)"
+    }
+   ]
+  },
+  {
+   "id": "harms",
+   "part": "limits",
+   "text": " Serious adverse reactions were reported in 20% of those treated.",
+   "basis": "report",
+   "check": "Who enters the safety denominator, including people with incomplete follow-up?",
+   "evidence": [
+    {
+     "id": "az-safety",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 6.1, AZUR-1",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Serious adverse reactions",
+     "who": "All 154 treated participants",
+     "assessed_by": "Regulatory safety summary",
+     "when": "During safety observation",
+     "data_cutoff": null,
+     "result": "Serious adverse reactions were reported in 20%. The 3% who permanently discontinued for adverse reactions represent a separate measure."
+    }
+   ]
+  },
+  {
+   "id": "outcome-limit",
+   "part": "limits",
+   "text": " These results do not establish cure or a survival advantage.",
+   "basis": "interpretation",
+   "check": "Which outcomes did the study measure, and what would require longer follow-up or a comparison group?",
+   "evidence": [
+    {
+     "id": "az-central",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and notes",
+     "pmid": null,
+     "disputes": [
+      {
+       "note": "Verify the lower confidence limit with attributable FDA clarification before citing one interval.",
+       "readings": [
+        {
+         "source": "FDA prescribing information, supplement 015",
+         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+         "where": "Section 14.2, Table 13, central-review cCR12 row and footnote d",
+         "value": "47% (95% interval 37% to 56%), 54 of 116"
+        },
+        {
+         "source": "FDA approval announcement",
+         "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-dostarlimab-locally-advanced-rectal-cancer",
+         "where": "Efficacy results paragraph, central-review evaluable patients",
+         "value": "47% (95% interval 27% to 56%), of 116"
+        }
+       ]
+      }
+     ],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "116 evaluable under central review criteria. 38 still immature.",
+     "assessed_by": "Independent central review",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "54 of 116 people (47%)"
+    },
+    {
+     "id": "az-local",
+     "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761174s015lbl.pdf",
+     "where": "Section 14.2, Table 13 and accompanying analysis",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Prescribing information",
+     "date": "2026-10-19",
+     "study": "AZUR-1",
+     "trial": "NCT05723562",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "144 evaluable under investigator criteria. The label does not say how many of the other 10 are still being followed.",
+     "assessed_by": "Investigators",
+     "when": "12 months",
+     "data_cutoff": "2026-04-20",
+     "result": "98 of 144 people (68%)"
+    }
+   ]
+  }
+ ],
+ "revisions": [
+  {
+   "id": "rectal-1",
+   "date": "2022-06-05",
+   "what": "First answer",
+   "why": "First answer, from the early report of 12 people. It says nothing yet about how long responses last.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9492301/",
+    "date": "2022-06-05",
+    "pmid": "35660797",
+    "trials": [
+     "NCT04165772"
+    ],
+    "role": "early report"
+   },
+   "changed": [],
+   "added": [],
+   "removed": [],
+   "first": {
+    "answer": "In the early single-arm report, all 12 assessed rectal participants had a clinical complete response after dostarlimab.",
+    "limits": "Small, selected group. Response at examination cannot establish cure or comparative effectiveness."
+   }
+  },
+  {
+   "id": "rectal-2",
+   "date": "2025-04-27",
+   "what": "Answer rewritten",
+   "why": "A larger report from the same study replaced the early count. The two reports include some of the same people, and its recurrence analysis uses a different group.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12661660/",
+    "date": "2025-04-27",
+    "pmid": "40293177",
+    "trials": [
+     "NCT04165772"
+    ],
+    "role": "expanded cohort"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "In the early single-arm report, all 12 assessed rectal participants had a clinical complete response after dostarlimab.",
+     "after": "The expanded MSK study reported a clinical complete response in all 49 rectal participants who finished dostarlimab."
+    },
+    {
+     "part": "limits",
+     "before": "Small, selected group. Response at examination cannot establish cure or comparative effectiveness.",
+     "after": "This is a completer result. Follow-up identified rectal regrowth. The study cannot establish cure or superiority."
+    }
+   ],
+   "added": [
+    {
+     "id": "msk49",
+     "measured": "Clinical complete response",
+     "who": "Rectal cohort 1 treatment completers",
+     "result": "49 of 49 people (100%)",
+     "where": "Results, cohort 1 responses"
+    },
+    {
+     "id": "msk-followup",
+     "measured": "Recurrence context",
+     "who": "50 rectal participants in recurrence analysis. Pooled recurrence count spans two cohorts.",
+     "result": "Five recurrences across both cohorts include one rectal primary regrowth. The total cannot be assigned to the 49 completers.",
+     "where": "Results, recurrence-free survival"
+    }
+   ],
+   "removed": [
+    {
+     "id": "msk12",
+     "measured": "Clinical complete response",
+     "who": "Rectal treatment completers with at least six months of follow-up",
+     "result": "12 of 12 people (100%)",
+     "where": "Results, first 12 participants"
+    }
+   ]
+  },
+  {
+   "id": "rectal-3",
+   "date": "2026-10-25",
+   "what": "Answer rewritten",
+   "why": "AZUR-1 added results on how long responses last and on harms. Two different outcomes both come to 110 of 154 people, and neither one measures sustained response alone.",
+   "report": {
+    "kind": "Pre-proof",
+    "url": "https://inrepo02.dkfz.de/record/317174/files/1-s2.0-S0923753426080701-main.pdf",
+    "date": "2026-10-25",
+    "pmid": "42927858",
+    "trials": [
+     "NCT05723562"
+    ],
+    "role": "primary analysis"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "The expanded MSK study reported a clinical complete response in all 49 rectal participants who finished dostarlimab.",
+     "after": "A separate study, AZUR-1, assessed whether a clinical complete response was sustained at 12 months. The clock started at the first assessment showing that response after the last dose. Central reviewers counted 54 of 116 evaluable participants and investigators counted 98 of 144."
+    },
+    {
+     "part": "limits",
+     "before": "This is a completer result. Follow-up identified rectal regrowth. The study cannot establish cure or superiority.",
+     "after": "Eligibility for assessment differed. Some follow-up was incomplete. Serious adverse reactions were reported in 20% of those treated. These results do not establish cure or a survival advantage."
+    }
+   ],
+   "added": [
+    {
+     "id": "az-ever",
+     "measured": "Any clinical complete response",
+     "who": "All 154 treated participants",
+     "result": "110 of 154 people (71%)",
+     "where": "Results, pp. 9–10, response at any time"
+    },
+    {
+     "id": "az-composite",
+     "measured": "Sustained clinical response or pathological complete response after surgery",
+     "who": "144 evaluable. Includes 98 sustained clinical responses and 12 pathological responses.",
+     "result": "110 of 144 people (76%)",
+     "where": "Results, pp. 9–10, composite analysis"
+    },
+    {
+     "id": "az-central",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "116 evaluable under central review criteria. 38 still immature.",
+     "result": "54 of 116 people (47%)",
+     "where": "Section 14.2, Table 13 and notes"
+    },
+    {
+     "id": "az-local",
+     "measured": "Sustained clinical complete response at 12 months (cCR12), measured from the first assessment showing complete response after the last dose",
+     "who": "144 evaluable under investigator criteria. The label does not say how many of the other 10 are still being followed.",
+     "result": "98 of 144 people (68%)",
+     "where": "Section 14.2, Table 13 and accompanying analysis"
+    },
+    {
+     "id": "az-observed",
+     "measured": "No further oncological treatment, progression or relapse",
+     "who": "All 154 treated participants",
+     "result": "110 of 154 people (71%)",
+     "where": "Section 14.2, p. 31, narrative immediately before Table 13"
+    },
+    {
+     "id": "az-safety",
+     "measured": "Serious adverse reactions",
+     "who": "All 154 treated participants",
+     "result": "Serious adverse reactions were reported in 20%. The 3% who permanently discontinued for adverse reactions represent a separate measure.",
+     "where": "Section 6.1, AZUR-1"
+    }
+   ],
+   "removed": []
+  }
+ ],
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "NCT05723562",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   },
+   {
+    "name": "NCT04165772",
+    "repeats": false,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": null,
+    "last_run_complete": null
+   },
+   {
+    "name": "rectal-dostarlimab",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "rectal-dmmr",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 100,
+  "read": 77,
+  "report_results": 12,
+  "cited": 3,
+  "set_aside": {
+   "About a different group of patients": 17,
+   "About a different drug": 5,
+   "About something else": 1
+  }
+ }
+}

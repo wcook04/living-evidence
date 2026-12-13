@@ -1,0 +1,581 @@
+{
+ "id": "her2",
+ "kind": "clinical",
+ "status": "answer",
+ "question": "What did the two trials of trastuzumab deruxtecan show in advanced HER2-low breast cancer?",
+ "condition": "HER2-low breast cancer",
+ "compound": "Trastuzumab deruxtecan",
+ "covers": "People with HER2-low breast cancer that has spread or cannot be removed by surgery.",
+ "compared_with": "Chemotherapy chosen by each person's doctor.",
+ "short_name": "Trastuzumab deruxtecan for HER2-low breast cancer",
+ "stage": 3,
+ "tone": "benefit",
+ "one_line": "In one of the two trials people lived a median 22.9 months, against 16.8 on chemotherapy. 45 of 371 developed lung injury.",
+ "dated": "2025-10-16",
+ "passages": [
+  {
+   "id": "after-chemo",
+   "part": "answer",
+   "text": "With longer follow-up in DESTINY-Breast04 after prior chemotherapy, median survival was 22.9 months with trastuzumab deruxtecan versus 16.8 with chemotherapy.",
+   "basis": "report",
+   "check": "Who had already received chemotherapy, and where does the report give the two medians?",
+   "evidence": [
+    {
+     "id": "db04-updated-os",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705423/",
+     "where": "Abstract, updated overall survival in the full cohort",
+     "pmid": "41062831",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2025-10-08",
+     "study": "DESTINY-Breast04",
+     "trial": "NCT03734029",
+     "measured": "Overall survival",
+     "who": "All 557 randomised participants with HER2-low disease across both hormone receptor groups",
+     "assessed_by": "Trial survival follow-up",
+     "when": "Median follow-up 32.0 months. Median survival 22.9 months with T-DXd and 16.8 with chemotherapy.",
+     "data_cutoff": "2023-03-01",
+     "result": "Hazard ratio 0.69, with 373 and 184 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    }
+   ]
+  },
+  {
+   "id": "lung-harms",
+   "part": "answer",
+   "text": " Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including four fatal cases.",
+   "basis": "report",
+   "check": "Are the fatal cases included in the total?",
+   "evidence": [
+    {
+     "id": "db04-updated-ild",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705423/",
+     "where": "Safety, adverse events of special interest and Extended Data Table 6",
+     "pmid": "41062831",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2025-10-08",
+     "study": "DESTINY-Breast04",
+     "trial": "NCT03734029",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "T-DXd recipients in the safety analysis",
+     "assessed_by": "Independent adjudication committee",
+     "when": "Through extended follow-up, including fatal cases",
+     "data_cutoff": "2023-03-01",
+     "result": "45 of 371 people (12%)"
+    },
+    {
+     "id": "db04-updated-fatal",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705423/",
+     "where": "Safety, paragraph explaining the change in grade, and Extended Data Table 6",
+     "pmid": "41062831",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2025-10-08",
+     "study": "DESTINY-Breast04",
+     "trial": "NCT03734029",
+     "measured": "Fatal drug-related interstitial lung disease or pneumonitis (grade 5)",
+     "who": "T-DXd recipients in the safety analysis",
+     "assessed_by": "Independent adjudication committee",
+     "when": "Through extended follow-up. One previously grade 3 event was now grade 5.",
+     "data_cutoff": "2023-03-01",
+     "result": "4 of 371 people (1%)"
+    }
+   ]
+  },
+  {
+   "id": "before-chemo",
+   "part": "answer",
+   "text": " DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease.",
+   "basis": "report",
+   "check": "Which treatments had participants already received?",
+   "evidence": [
+    {
+     "id": "db06-pfs",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+     "where": "Figure 1A, HER2-low population, and abstract results",
+     "pmid": "39282896",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2024-09-15",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Progression-free survival, progression or death",
+     "who": "Primary HER2-low population of 713 with hormone receptor-positive disease after endocrine therapy and no prior chemotherapy for metastatic disease",
+     "assessed_by": "Blinded independent central review",
+     "when": "Primary report. Median 13.2 months with T-DXd and 8.1 with chemotherapy.",
+     "data_cutoff": "2024-03-18",
+     "result": "Hazard ratio 0.62, with 359 and 354 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    }
+   ]
+  },
+  {
+   "id": "progression",
+   "part": "answer",
+   "text": " In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy.",
+   "basis": "report",
+   "check": "Which group contributed to this progression endpoint?",
+   "evidence": [
+    {
+     "id": "db06-pfs",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+     "where": "Figure 1A, HER2-low population, and abstract results",
+     "pmid": "39282896",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2024-09-15",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Progression-free survival, progression or death",
+     "who": "Primary HER2-low population of 713 with hormone receptor-positive disease after endocrine therapy and no prior chemotherapy for metastatic disease",
+     "assessed_by": "Blinded independent central review",
+     "when": "Primary report. Median 13.2 months with T-DXd and 8.1 with chemotherapy.",
+     "data_cutoff": "2024-03-18",
+     "result": "Hazard ratio 0.62, with 359 and 354 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    }
+   ]
+  },
+  {
+   "id": "mixed-survival",
+   "part": "answer",
+   "text": " A later interim analysis reported median overall survival of 30.5 versus 27.2 months across the combined HER2-low and HER2-ultralow groups.",
+   "basis": "report",
+   "check": "Did the survival estimate include people with HER2-ultralow disease?",
+   "evidence": [
+    {
+     "id": "db06-mixed-os",
+     "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+     "where": "IQWiG A25-116, German PDF page 31, Table 9, Gesamtüberleben",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Health technology assessment",
+     "date": "2025-10-16",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Overall survival",
+     "who": "All 866 randomised participants with hormone receptor-positive disease, including 713 with HER2-low and 153 with HER2-ultralow disease",
+     "assessed_by": "Trial survival follow-up as reported by IQWiG",
+     "when": "Second interim analysis. Median 30.5 months with T-DXd and 27.2 with chemotherapy. The 95% confidence interval for the hazard ratio was 0.66 to 0.94.",
+     "data_cutoff": "2025-03-24",
+     "result": "Hazard ratio 0.79, with 436 and 430 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    }
+   ]
+  },
+  {
+   "id": "population",
+   "part": "limits",
+   "text": "The survival estimate covers all 866 participants, including 153 with HER2-ultralow disease. It cannot establish the result for the 713 with HER2-low disease alone.",
+   "basis": "comparison",
+   "check": "Can the combined survival estimate answer the question for the smaller group?",
+   "evidence": [
+    {
+     "id": "db06-mixed-os",
+     "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+     "where": "IQWiG A25-116, German PDF page 31, Table 9, Gesamtüberleben",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Health technology assessment",
+     "date": "2025-10-16",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Overall survival",
+     "who": "All 866 randomised participants with hormone receptor-positive disease, including 713 with HER2-low and 153 with HER2-ultralow disease",
+     "assessed_by": "Trial survival follow-up as reported by IQWiG",
+     "when": "Second interim analysis. Median 30.5 months with T-DXd and 27.2 with chemotherapy. The 95% confidence interval for the hazard ratio was 0.66 to 0.94.",
+     "data_cutoff": "2025-03-24",
+     "result": "Hazard ratio 0.79, with 436 and 430 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    },
+    {
+     "id": "db06-pfs",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+     "where": "Figure 1A, HER2-low population, and abstract results",
+     "pmid": "39282896",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2024-09-15",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Progression-free survival, progression or death",
+     "who": "Primary HER2-low population of 713 with hormone receptor-positive disease after endocrine therapy and no prior chemotherapy for metastatic disease",
+     "assessed_by": "Blinded independent central review",
+     "when": "Primary report. Median 13.2 months with T-DXd and 8.1 with chemotherapy.",
+     "data_cutoff": "2024-03-18",
+     "result": "Hazard ratio 0.62, with 359 and 354 people in the two groups",
+     "result_note": "A hazard ratio below 1 favours the first group named, and above 1 the second. At 1 the two groups did the same."
+    }
+   ]
+  },
+  {
+   "id": "later-counts",
+   "part": "limits",
+   "text": " Across both groups, IQWiG recorded interstitial lung disease or pneumonitis in 59 of 434 conjugate recipients and 1 of 417 chemotherapy recipients.",
+   "basis": "comparison",
+   "check": "How many people were assessed for this event in each arm?",
+   "evidence": [
+    {
+     "id": "db06-mixed-ild",
+     "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+     "where": "IQWiG A25-116, German PDF pages 28 and 32, Table 9, ILD / Pneumonitis, T-DXd column",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Health technology assessment",
+     "date": "2025-10-16",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Interstitial lung disease or pneumonitis, adverse events of special interest",
+     "who": "T-DXd recipients across HER2-low and HER2-ultralow disease",
+     "assessed_by": "Adjudication committee using the terms described in IQWiG Table 9, footnote h",
+     "when": "Through the second interim cutoff. The table gives no separate count of drug-related fatalities.",
+     "data_cutoff": "2025-03-24",
+     "result": "59 of 434 people (14%)"
+    },
+    {
+     "id": "db06-control-ild",
+     "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+     "where": "IQWiG A25-116, German PDF pages 28 and 32, Table 9, ILD / Pneumonitis, comparator column",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Health technology assessment",
+     "date": "2025-10-16",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Interstitial lung disease or pneumonitis, adverse events of special interest",
+     "who": "Chemotherapy recipients across HER2-low and HER2-ultralow disease",
+     "assessed_by": "Adjudication committee using the terms described in IQWiG Table 9, footnote h",
+     "when": "Through the second interim cutoff. The table gives no separate count of drug-related fatalities.",
+     "data_cutoff": "2025-03-24",
+     "result": "1 of 417 people (0%)"
+    }
+   ]
+  },
+  {
+   "id": "earlier-counts",
+   "part": "limits",
+   "text": " The earlier paper counted 49 drug-related cases in the conjugate arm, three fatal.",
+   "basis": "report",
+   "check": "Which events did the original authors attribute to treatment?",
+   "evidence": [
+    {
+     "id": "db06-ild",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+     "where": "Results, Safety, treated population and lung events, supplementary Tables S6 and S7",
+     "pmid": "39282896",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2024-09-15",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "All treated T-DXd recipients across HER2-low and HER2-ultralow disease. The safety denominator spans both groups.",
+     "assessed_by": "Independent adjudication committee",
+     "when": "Through the primary cutoff, including three fatal events",
+     "data_cutoff": "2024-03-18",
+     "result": "49 of 434 people (11%)"
+    }
+   ]
+  },
+  {
+   "id": "attribution",
+   "part": "limits",
+   "text": " The later table does not specify drug attribution, so the counts alone cannot establish ten new drug-related cases.",
+   "basis": "interpretation",
+   "check": "Did the two reports use the same definition of a lung injury?",
+   "evidence": [
+    {
+     "id": "db06-ild",
+     "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+     "where": "Results, Safety, treated population and lung events, supplementary Tables S6 and S7",
+     "pmid": "39282896",
+     "disputes": [],
+     "kind": "Journal article",
+     "date": "2024-09-15",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "All treated T-DXd recipients across HER2-low and HER2-ultralow disease. The safety denominator spans both groups.",
+     "assessed_by": "Independent adjudication committee",
+     "when": "Through the primary cutoff, including three fatal events",
+     "data_cutoff": "2024-03-18",
+     "result": "49 of 434 people (11%)"
+    },
+    {
+     "id": "db06-mixed-ild",
+     "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+     "where": "IQWiG A25-116, German PDF pages 28 and 32, Table 9, ILD / Pneumonitis, T-DXd column",
+     "pmid": null,
+     "disputes": [],
+     "kind": "Health technology assessment",
+     "date": "2025-10-16",
+     "study": "DESTINY-Breast06",
+     "trial": "NCT04494425",
+     "measured": "Interstitial lung disease or pneumonitis, adverse events of special interest",
+     "who": "T-DXd recipients across HER2-low and HER2-ultralow disease",
+     "assessed_by": "Adjudication committee using the terms described in IQWiG Table 9, footnote h",
+     "when": "Through the second interim cutoff. The table gives no separate count of drug-related fatalities.",
+     "data_cutoff": "2025-03-24",
+     "result": "59 of 434 people (14%)"
+    }
+   ]
+  }
+ ],
+ "revisions": [
+  {
+   "id": "her2-1",
+   "date": "2022-06-05",
+   "what": "First answer",
+   "why": "First answer, from DESTINY-Breast04. Both comparisons use everyone who was randomised. Lung injuries are counted among the 371 people who received the drug, and the total includes the fatal cases.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561652/",
+    "date": "2022-06-05",
+    "pmid": "35665782",
+    "trials": [
+     "NCT03734029"
+    ],
+    "role": "randomised phase III primary report"
+   },
+   "changed": [],
+   "added": [],
+   "removed": [],
+   "first": {
+    "answer": "DESTINY-Breast04 studied HER2-low advanced breast cancer after prior chemotherapy. Median survival was 23.4 months with trastuzumab deruxtecan versus 16.8 with physician-selected chemotherapy. Median time to progression or death was 9.9 versus 5.1 months. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis. Three cases were fatal.",
+    "limits": "These results combine both hormone receptor groups. The primary endpoint was progression-free survival in the hormone receptor-positive group alone. People who relapsed during or within six months of adjuvant chemotherapy were also eligible."
+   }
+  },
+  {
+   "id": "her2-2",
+   "date": "2024-09-15",
+   "what": "Answer rewritten",
+   "why": "DESTINY-Breast06 reported results for people who had not yet had chemotherapy for metastatic disease. We added it as a separate trial, because the survival result after chemotherapy does not answer the survival question there.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2407086",
+    "date": "2024-09-15",
+    "pmid": "39282896",
+    "trials": [
+     "NCT04494425"
+    ],
+    "role": "separate randomised phase III trial"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "DESTINY-Breast04 studied HER2-low advanced breast cancer after prior chemotherapy. Median survival was 23.4 months with trastuzumab deruxtecan versus 16.8 with physician-selected chemotherapy. Median time to progression or death was 9.9 versus 5.1 months. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis. Three cases were fatal.",
+     "after": "In DESTINY-Breast04 after prior chemotherapy, median survival was 23.4 months with trastuzumab deruxtecan versus 16.8 with chemotherapy. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including three fatal cases. DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease. In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy. Overall survival was still uncertain at that analysis."
+    },
+    {
+     "part": "limits",
+     "before": "These results combine both hormone receptor groups. The primary endpoint was progression-free survival in the hormone receptor-positive group alone. People who relapsed during or within six months of adjuvant chemotherapy were also eligible.",
+     "after": "DESTINY-Breast06 tested progression-free survival in 713 people with HER2-low disease. The 153 with HER2-ultralow disease (IHC 0 with membrane staining) formed an exploratory subgroup. Safety data span both groups. Of 434 people who received the conjugate, 49 had drug-related lung injury, including three fatal cases."
+    }
+   ],
+   "added": [
+    {
+     "id": "db06-pfs",
+     "measured": "Progression-free survival, progression or death",
+     "who": "Primary HER2-low population of 713 with hormone receptor-positive disease after endocrine therapy and no prior chemotherapy for metastatic disease",
+     "result": "Hazard ratio 0.62, with 359 and 354 people in the two groups",
+     "where": "Figure 1A, HER2-low population, and abstract results"
+    },
+    {
+     "id": "db06-os",
+     "measured": "Overall survival maturity",
+     "who": "Trial-level reporting status at the first progression-free survival analysis",
+     "result": "Overall survival data were immature at this analysis. The report could not establish longer life in this setting.",
+     "where": "Abstract, Results, survival data maturity"
+    },
+    {
+     "id": "db06-ild",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "All treated T-DXd recipients across HER2-low and HER2-ultralow disease. The safety denominator spans both groups.",
+     "result": "49 of 434 people (11%)",
+     "where": "Results, Safety, treated population and lung events, supplementary Tables S6 and S7"
+    }
+   ],
+   "removed": [
+    {
+     "id": "db04-pfs",
+     "measured": "Progression-free survival, progression or death",
+     "who": "All 557 randomised participants with HER2-low disease across both hormone receptor groups. This was a secondary analysis.",
+     "result": "Hazard ratio 0.50, with 373 and 184 people in the two groups",
+     "where": "Table 2, all patients, progression-free survival"
+    }
+   ]
+  },
+  {
+   "id": "her2-3",
+   "date": "2025-10-08",
+   "what": "Answer rewritten",
+   "why": "Longer follow-up of DESTINY-Breast04 was published. The same 45 lung-injury cases now include four deaths, because one severe case became fatal. The survival estimate was updated from the same participants. There was no new follow-up for DESTINY-Breast06.",
+   "report": {
+    "kind": "Journal article",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12705423/",
+    "date": "2025-10-08",
+    "pmid": "41062831",
+    "trials": [
+     "NCT03734029"
+    ],
+    "role": "updated survival and safety"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "In DESTINY-Breast04 after prior chemotherapy, median survival was 23.4 months with trastuzumab deruxtecan versus 16.8 with chemotherapy. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including three fatal cases. DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease. In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy. Overall survival was still uncertain at that analysis.",
+     "after": "With longer follow-up in DESTINY-Breast04 after prior chemotherapy, median survival was 22.9 months with trastuzumab deruxtecan versus 16.8 with chemotherapy. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including four fatal cases. DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease. In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy. Overall survival was still uncertain at that analysis."
+    }
+   ],
+   "added": [
+    {
+     "id": "db04-updated-os",
+     "measured": "Overall survival",
+     "who": "All 557 randomised participants with HER2-low disease across both hormone receptor groups",
+     "result": "Hazard ratio 0.69, with 373 and 184 people in the two groups",
+     "where": "Abstract, updated overall survival in the full cohort"
+    },
+    {
+     "id": "db04-updated-ild",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "T-DXd recipients in the safety analysis",
+     "result": "45 of 371 people (12%)",
+     "where": "Safety, adverse events of special interest and Extended Data Table 6"
+    },
+    {
+     "id": "db04-updated-fatal",
+     "measured": "Fatal drug-related interstitial lung disease or pneumonitis (grade 5)",
+     "who": "T-DXd recipients in the safety analysis",
+     "result": "4 of 371 people (1%)",
+     "where": "Safety, paragraph explaining the change in grade, and Extended Data Table 6"
+    }
+   ],
+   "removed": [
+    {
+     "id": "db04-os",
+     "measured": "Overall survival",
+     "who": "All 557 randomised participants with HER2-low disease across both hormone receptor groups",
+     "result": "Hazard ratio 0.64, with 373 and 184 people in the two groups",
+     "where": "Table 2, all patients, overall survival"
+    },
+    {
+     "id": "db04-ild",
+     "measured": "Drug-related interstitial lung disease or pneumonitis, any grade",
+     "who": "T-DXd recipients in the safety analysis",
+     "result": "45 of 371 people (12%)",
+     "where": "Results, Safety, analysis population and adjudicated lung events"
+    },
+    {
+     "id": "db04-fatal",
+     "measured": "Fatal drug-related interstitial lung disease or pneumonitis (grade 5)",
+     "who": "T-DXd recipients in the safety analysis",
+     "result": "3 of 371 people (1%)",
+     "where": "Results, Safety, grade 5 among adjudicated lung events"
+    }
+   ]
+  },
+  {
+   "id": "her2-4",
+   "date": "2025-10-16",
+   "what": "Answer rewritten",
+   "why": "A second interim analysis of DESTINY-Breast06 reported survival for the wider trial group, which includes HER2-ultralow disease. We kept that separate from the HER2-low progression result. Its safety table counts lung injuries of special interest and does not say how many deaths were attributed to the drug.",
+   "report": {
+    "kind": "Health technology assessment",
+    "url": "https://www.iqwig.de/download/a25-116_trastuzumab-deruxtecan_addendum-zum-projekt-a25-54_v1-0.pdf",
+    "date": "2025-10-16",
+    "pmid": null,
+    "trials": [
+     "NCT04494425"
+    ],
+    "role": "second interim survival analysis and safety assessment"
+   },
+   "changed": [
+    {
+     "part": "answer",
+     "before": "With longer follow-up in DESTINY-Breast04 after prior chemotherapy, median survival was 22.9 months with trastuzumab deruxtecan versus 16.8 with chemotherapy. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including four fatal cases. DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease. In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy. Overall survival was still uncertain at that analysis.",
+     "after": "With longer follow-up in DESTINY-Breast04 after prior chemotherapy, median survival was 22.9 months with trastuzumab deruxtecan versus 16.8 with chemotherapy. Of 371 people who received the conjugate, 45 developed drug-related interstitial lung disease or pneumonitis, including four fatal cases. DESTINY-Breast06 studied hormone receptor-positive disease after endocrine therapy and before chemotherapy for metastatic disease. In its HER2-low group, median time to progression or death was 13.2 months with the conjugate versus 8.1 with chemotherapy. A later interim analysis reported median overall survival of 30.5 versus 27.2 months across the combined HER2-low and HER2-ultralow groups."
+    },
+    {
+     "part": "limits",
+     "before": "DESTINY-Breast06 tested progression-free survival in 713 people with HER2-low disease. The 153 with HER2-ultralow disease (IHC 0 with membrane staining) formed an exploratory subgroup. Safety data span both groups. Of 434 people who received the conjugate, 49 had drug-related lung injury, including three fatal cases.",
+     "after": "The survival estimate covers all 866 participants, including 153 with HER2-ultralow disease. It cannot establish the result for the 713 with HER2-low disease alone. Across both groups, IQWiG recorded interstitial lung disease or pneumonitis in 59 of 434 conjugate recipients and 1 of 417 chemotherapy recipients. The earlier paper counted 49 drug-related cases in the conjugate arm, three fatal. The later table does not specify drug attribution, so the counts alone cannot establish ten new drug-related cases."
+    }
+   ],
+   "added": [
+    {
+     "id": "db06-mixed-os",
+     "measured": "Overall survival",
+     "who": "All 866 randomised participants with hormone receptor-positive disease, including 713 with HER2-low and 153 with HER2-ultralow disease",
+     "result": "Hazard ratio 0.79, with 436 and 430 people in the two groups",
+     "where": "IQWiG A25-116, German PDF page 31, Table 9, Gesamtüberleben"
+    },
+    {
+     "id": "db06-control-ild",
+     "measured": "Interstitial lung disease or pneumonitis, adverse events of special interest",
+     "who": "Chemotherapy recipients across HER2-low and HER2-ultralow disease",
+     "result": "1 of 417 people (0%)",
+     "where": "IQWiG A25-116, German PDF pages 28 and 32, Table 9, ILD / Pneumonitis, comparator column"
+    },
+    {
+     "id": "db06-mixed-ild",
+     "measured": "Interstitial lung disease or pneumonitis, adverse events of special interest",
+     "who": "T-DXd recipients across HER2-low and HER2-ultralow disease",
+     "result": "59 of 434 people (14%)",
+     "where": "IQWiG A25-116, German PDF pages 28 and 32, Table 9, ILD / Pneumonitis, T-DXd column"
+    }
+   ],
+   "removed": [
+    {
+     "id": "db06-os",
+     "measured": "Overall survival maturity",
+     "who": "Trial-level reporting status at the first progression-free survival analysis",
+     "result": "Overall survival data were immature at this analysis. The report could not establish longer life in this setting.",
+     "where": "Abstract, Results, survival data maturity"
+    }
+   ]
+  }
+ ],
+ "searches": {
+  "from": "2026-11-13",
+  "through": "2026-12-12",
+  "searches": [
+   {
+    "name": "NCT03734029",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "NCT04494425",
+    "repeats": true,
+    "complete_through": null,
+    "first_day_missing": "2026-11-13",
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   },
+   {
+    "name": "her2-low",
+    "repeats": true,
+    "complete_through": "2026-12-12",
+    "first_day_missing": null,
+    "last_run": "2026-12-13",
+    "last_run_complete": true
+   }
+  ]
+ },
+ "paper_counts": {
+  "found": 571,
+  "read": 475,
+  "report_results": 70,
+  "cited": 3,
+  "set_aside": {
+   "About a different drug": 15,
+   "Laboratory or animal work": 7,
+   "About something else": 15,
+   "About a different group of patients": 59
+  }
+ }
+}
