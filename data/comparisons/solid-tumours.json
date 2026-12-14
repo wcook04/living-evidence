@@ -1,1 +1,1 @@
-{"built":"2026-12-14","columns":[],"compare_across_trials":false,"edition":6,"extensions":2,"id":"solid-tumours","reason":"Read across a row for one group. Compare values only when they share a comparison ID. Studies may differ in who took part, how long they were followed and what was measured.","rows":[],"schema":2}
+{"built":"2026-12-14","columns":[],"compare_across_trials":false,"edition":6,"extensions":3,"id":"solid-tumours","reason":"There are no study-group results available for this table.","rows":[],"schema":2}
